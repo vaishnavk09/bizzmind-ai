@@ -31,6 +31,7 @@ load_dotenv()
 
 from pipeline.ingestion import DataIngestionPipeline
 from pipeline.vector_store import VectorStoreManager
+from pipeline.config import GROQ_MODEL
 from langchain_groq import ChatGroq
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
@@ -163,7 +164,7 @@ def run_eval(output_path: Optional[str] = None) -> dict:
     vsm.build_store(chunks)
 
     api_key = os.environ.get("GROQ_API_KEY", "")
-    llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0, api_key=api_key)
+    llm = ChatGroq(model=GROQ_MODEL, temperature=0, api_key=api_key)
 
     results: list[EvalResult] = []
     for entry in GOLDEN_SET:

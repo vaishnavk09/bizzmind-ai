@@ -1,0 +1,26 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets & local config
+.env
+*.env
+.vscode/
+
+# Frontend — rebuilt inside the image
+frontend/node_modules/
+frontend/dist/
+
+# Runtime artifacts — created at run time, not baked in
+faiss_index/
+reports/
+.hf_cache/
+
+# Misc
+.git/
+.gitignore
+*.md
+!requirements.txt

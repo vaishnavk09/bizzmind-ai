@@ -60,6 +60,22 @@ python data/generate_mock.py
 streamlit run app.py
 ```
 
+### React frontend (optional)
+
+A Vite + React + TypeScript interface is available alongside Streamlit. Run the
+FastAPI backend and the dev server together:
+
+```bash
+# Backend (from bizzmind-ai/)
+uvicorn api.main:app --reload --port 8000
+
+# Frontend (from bizzmind-ai/frontend/)
+npm install
+npm run dev        # http://localhost:5173
+```
+
+See `frontend/README.md` for details.
+
 ---
 
 ## Key Features

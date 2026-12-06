@@ -21,6 +21,11 @@ numpy>=1.26
 streamlit>=1.35
 plotly>=5.20
 
+# React frontend backend API
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+
 # PDF generation
 reportlab>=4.0
 

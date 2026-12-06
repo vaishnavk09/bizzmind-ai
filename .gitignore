@@ -23,6 +23,10 @@ env/
 # FAISS index (large binary, regenerate from data)
 faiss_index/
 
+# HuggingFace model cache (created inside Docker)
+.hf_cache/
+frontend/node_modules/
+
 # Temp / generated files
 temp_uploaded.csv
 reports/

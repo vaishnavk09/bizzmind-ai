@@ -7,6 +7,7 @@ from langgraph.checkpoint.memory import InMemorySaver
 from langchain_core.messages import SystemMessage
 from dotenv import load_dotenv
 
+from pipeline.config import GROQ_MODEL
 from pipeline.tools.base import ToolContext
 from pipeline.tools.trend_analyzer import make_trend_tool
 from pipeline.tools.anomaly_detector import make_anomaly_tool
@@ -66,7 +67,7 @@ class BizMindAgent:
             logger.warning("GROQ_API_KEY not set — agent will not work.")
 
         self.llm = ChatGroq(
-            model="llama-3.3-70b-versatile",
+            model=GROQ_MODEL,
             temperature=0,
             api_key=api_key,
         )
