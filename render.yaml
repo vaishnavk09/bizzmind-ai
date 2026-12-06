@@ -1,0 +1,17 @@
+# Render blueprint — single Docker service serving API + frontend.
+# Deploy: push this repo to GitHub, then in Render choose
+# "New +" → "Blueprint" and point it at the repo.
+services:
+  - type: web
+    name: bizmind-ai
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    # 512 MB (free/starter) will OOM: the embedding model needs headroom.
+    # Use at least a 2 GB plan.
+    plan: standard
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false # set this secret in the Render dashboard
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
