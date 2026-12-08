@@ -1,6 +1,6 @@
 """Translation utilities for BizMind AI.
 
-Uses the same Groq model as the agent to translate arbitrary business text
+Uses the same model as the agent to translate arbitrary business text
 between English and Hindi, preserving numbers, the ₹ symbol, markdown and the
 "→ Action:" convention used throughout the app.
 """

@@ -45,3 +45,6 @@ bizzmind-ai/data/*.csv
 # Logs
 logs/
 *.log
+
+# Brag-slim launch video output (generated, large binaries)
+brag-output/

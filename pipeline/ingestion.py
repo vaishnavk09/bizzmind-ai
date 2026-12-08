@@ -22,7 +22,7 @@ class DataIngestionPipeline:
         """
         Handles nulls, type conversions, and date parsing.
         """
-        df = df.dropna() # Basic null handling
+        df = df.dropna() # Basic null handling     
         if 'date' in df.columns:
             df['date'] = pd.to_datetime(df['date'])
         

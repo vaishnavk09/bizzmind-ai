@@ -6,8 +6,10 @@ langchain-core>=0.3
 langgraph>=0.2
 
 # Vector store & embeddings
+# fastembed runs MiniLM under onnxruntime (~150-250 MB) instead of pulling in
+# PyTorch via sentence-transformers (~1 GB), which was OOM-ing small instances.
 faiss-cpu>=1.8
-sentence-transformers>=3.0
+fastembed>=0.3
 huggingface-hub>=0.24
 
 # Hybrid RAG — BM25

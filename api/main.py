@@ -12,6 +12,7 @@ from the ``bizzmind-ai`` directory.
 
 import os
 import uuid
+import shutil
 import logging
 import tempfile
 from typing import Optional
@@ -74,6 +75,31 @@ app.add_middleware(
 # session_id -> {"df": DataFrame, "metrics": dict, "agent": BizMindAgent}
 SESSIONS: dict[str, dict] = {}
 
+# Cap how many sessions we hold in memory at once. Each session keeps a
+# dataframe + agent (and an on-disk FAISS index), so without a cap a long-lived
+# instance leaks memory and disk as people try the demo. Oldest is evicted
+# first. Override with MAX_SESSIONS.
+MAX_SESSIONS = int(os.environ.get("MAX_SESSIONS", "3"))
+
+
+def _evict_session(session_id: str) -> None:
+    """Drop a session from memory and remove its on-disk FAISS index."""
+    SESSIONS.pop(session_id, None)
+    index_dir = os.path.join("faiss_index", session_id)
+    try:
+        if os.path.isdir(index_dir):
+            shutil.rmtree(index_dir, ignore_errors=True)
+    except Exception:
+        logger.warning("Could not remove index dir for %s", session_id[:8])
+
+
+def _enforce_session_cap() -> None:
+    """Evict the oldest sessions until we're within MAX_SESSIONS."""
+    while len(SESSIONS) > MAX_SESSIONS:
+        oldest = next(iter(SESSIONS))
+        logger.info("Evicting oldest session %s (cap %d).", oldest[:8], MAX_SESSIONS)
+        _evict_session(oldest)
+
 DAY_ORDER = ["Monday", "Tuesday", "Wednesday", "Thursday",
              "Friday", "Saturday", "Sunday"]
 
@@ -120,7 +146,9 @@ def _build_session(csv_path: str) -> str:
 
     agent = BizMindAgent(df, vsm)
     SESSIONS[session_id] = {"df": df, "metrics": metrics, "agent": agent}
-    logger.info("Session %s built. Rows: %d", session_id[:8], len(df))
+    _enforce_session_cap()
+    logger.info("Session %s built. Rows: %d (live sessions: %d)",
+                session_id[:8], len(df), len(SESSIONS))
     return session_id
 
 

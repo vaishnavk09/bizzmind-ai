@@ -31,8 +31,9 @@ COPY data/ ./data/
 # Built frontend from stage 1.
 COPY --from=frontend /app/frontend/dist ./frontend/dist
 
-# Pre-download the embedding model so the first request doesn't stall on it.
-RUN python -c "from langchain_community.embeddings import HuggingFaceEmbeddings; HuggingFaceEmbeddings(model_name='sentence-transformers/all-MiniLM-L6-v2')"
+# Pre-download the ONNX embedding model so the first semantic query doesn't
+# stall on the download (fastembed caches it under HF_HOME).
+RUN python -c "from fastembed import TextEmbedding; TextEmbedding(model_name='sentence-transformers/all-MiniLM-L6-v2')"
 
 EXPOSE 8000
 
