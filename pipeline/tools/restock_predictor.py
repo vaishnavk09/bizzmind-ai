@@ -5,14 +5,10 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from pipeline.tools.base import ToolContext
 
-_CONTEXT_DF = None
 
-def set_context_df(df: pd.DataFrame):
-    global _CONTEXT_DF
-    _CONTEXT_DF = df
-
-
-def _run_prediction(df: pd.DataFrame, product_name: str) -> str:
+def run_restock_prediction(df: pd.DataFrame, product_name: str) -> str:
+    """Pure, session-safe restock estimation. Takes the dataframe explicitly —
+    no module-level state, so it is safe under concurrent requests."""
     df = df.copy()
     if product_name.lower() != "all":
         df = df[df["product"].str.lower() == product_name.lower()]
@@ -56,17 +52,6 @@ def make_restock_tool(ctx: "ToolContext"):
         """
         if ctx.df is None or ctx.df.empty:
             return "Error: No data available."
-        return _run_prediction(ctx.df, product_name)
+        return run_restock_prediction(ctx.df, product_name)
 
     return predict_restock
-
-
-@tool
-def predict_restock(product_name: str) -> str:
-    """
-    Estimates days until stockout for a product based on average daily sales velocity.
-    Input: product name or 'all'.
-    """
-    if _CONTEXT_DF is None or _CONTEXT_DF.empty:
-        return "Error: No data available."
-    return _run_prediction(_CONTEXT_DF, product_name)

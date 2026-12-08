@@ -1,4 +1,19 @@
+import logging
+
 import pandas as pd
+
+logger = logging.getLogger(__name__)
+
+# Columns the whole pipeline (features, charts, tools) depends on.
+REQUIRED_COLUMNS = [
+    "date", "product", "quantity_sold", "unit_price",
+    "customer_id", "category", "payment_mode",
+]
+
+# Fields a row cannot be useful without. Rows missing any of these are dropped;
+# other nulls are filled rather than discarding the whole row.
+_ESSENTIAL_FIELDS = ["date", "quantity_sold", "unit_price"]
+
 
 class DataIngestionPipeline:
     """
@@ -9,29 +24,60 @@ class DataIngestionPipeline:
 
     def load_csv(self, filepath: str) -> pd.DataFrame:
         """
-        Loads and validates CSV.
+        Loads a CSV. Raises ValueError with a clear, user-facing message on a
+        malformed or empty file.
         """
         try:
             df = pd.read_csv(filepath)
-            return df
+        except pd.errors.EmptyDataError:
+            raise ValueError("The uploaded CSV is empty.")
         except Exception as e:
-            print(f"Error loading CSV: {e}")
-            raise
+            raise ValueError(f"Could not read the CSV file: {e}")
+        if df.empty:
+            raise ValueError("The uploaded CSV has no rows.")
+        return df
+
+    def validate_columns(self, df: pd.DataFrame) -> pd.DataFrame:
+        """Ensure all required columns are present, with a clear error if not."""
+        missing = [c for c in REQUIRED_COLUMNS if c not in df.columns]
+        if missing:
+            raise ValueError(
+                "Your CSV is missing required column(s): "
+                f"{', '.join(missing)}. Expected columns: {', '.join(REQUIRED_COLUMNS)}."
+            )
+        return df
 
     def clean_data(self, df: pd.DataFrame) -> pd.DataFrame:
         """
-        Handles nulls, type conversions, and date parsing.
+        Validate schema, parse types, and clean nulls column-aware: drop a row
+        only when an *essential* field (date / quantity / price) is missing or
+        unparseable; fill other nulls instead of discarding the whole row.
         """
-        df = df.dropna() # Basic null handling     
-        if 'date' in df.columns:
-            df['date'] = pd.to_datetime(df['date'])
-        
-        # Convert numeric columns
-        if 'quantity_sold' in df.columns:
-            df['quantity_sold'] = pd.to_numeric(df['quantity_sold'], errors='coerce').fillna(0)
-        if 'unit_price' in df.columns:
-            df['unit_price'] = pd.to_numeric(df['unit_price'], errors='coerce').fillna(0)
-            
+        self.validate_columns(df)
+        df = df.copy()
+
+        # Type coercion — bad values become NaN/NaT rather than raising.
+        df['date'] = pd.to_datetime(df['date'], errors='coerce')
+        df['quantity_sold'] = pd.to_numeric(df['quantity_sold'], errors='coerce')
+        df['unit_price'] = pd.to_numeric(df['unit_price'], errors='coerce')
+
+        # Drop only rows missing an essential field; keep the rest.
+        before = len(df)
+        df = df.dropna(subset=_ESSENTIAL_FIELDS)
+        dropped = before - len(df)
+        if dropped:
+            logger.info("Dropped %d row(s) missing essential fields (of %d).", dropped, before)
+
+        if df.empty:
+            raise ValueError(
+                "No usable rows after cleaning — check that date, quantity_sold "
+                "and unit_price are filled and valid."
+            )
+
+        # Fill non-essential categorical nulls rather than dropping the row.
+        for col in ["product", "customer_id", "category", "payment_mode"]:
+            df[col] = df[col].fillna("Unknown")
+
         return df
 
     def add_features(self, df: pd.DataFrame) -> pd.DataFrame:

@@ -5,15 +5,10 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from pipeline.tools.base import ToolContext
 
-# Legacy global kept for backward-compat; use make_trend_tool() in new code.
-_CONTEXT_DF = None
 
-def set_context_df(df: pd.DataFrame):
-    global _CONTEXT_DF
-    _CONTEXT_DF = df
-
-
-def _run_analysis(df: pd.DataFrame, query: str) -> str:
+def run_trend_analysis(df: pd.DataFrame, query: str) -> str:
+    """Pure, session-safe trend analysis. Takes the dataframe explicitly —
+    no module-level state, so it is safe under concurrent requests."""
     query = query.lower()
     try:
         if "product" in query:
@@ -65,19 +60,6 @@ def make_trend_tool(ctx: "ToolContext"):
         """
         if ctx.df is None or ctx.df.empty:
             return "Error: No data available for analysis."
-        return _run_analysis(ctx.df, query)
+        return run_trend_analysis(ctx.df, query)
 
     return analyze_trends
-
-
-# Legacy @tool used when tools are still invoked without factory (Smart Alerts tab, etc.)
-@tool
-def analyze_trends(query: str) -> str:
-    """
-    Useful for answering questions about top products, peak days, best categories,
-    or payment mode breakdowns.
-    Input: a string like 'top products', 'peak days', 'best category', 'payment modes'.
-    """
-    if _CONTEXT_DF is None or _CONTEXT_DF.empty:
-        return "Error: No data available for analysis."
-    return _run_analysis(_CONTEXT_DF, query)

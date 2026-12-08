@@ -11,15 +11,17 @@ from the ``bizzmind-ai`` directory.
 """
 
 import os
+import time
 import uuid
 import shutil
 import logging
 import tempfile
-from typing import Optional
+from collections import deque
 
-import pandas as pd
 from dotenv import load_dotenv
-from fastapi import FastAPI, File, UploadFile, HTTPException
+from fastapi import (
+    FastAPI, File, UploadFile, HTTPException, Request, Header, Depends,
+)
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -29,9 +31,9 @@ from pipeline.ingestion import DataIngestionPipeline
 from pipeline.vector_store import VectorStoreManager
 from pipeline.agent import BizMindAgent
 from pipeline.report import generate_weekly_report
-from pipeline.tools.anomaly_detector import detect_anomalies, set_context_df as set_anom
-from pipeline.tools.restock_predictor import predict_restock, set_context_df as set_rest
-from pipeline.tools.revenue_forecaster import forecast_revenue, set_context_df as set_rev
+from pipeline.tools.anomaly_detector import run_anomaly_detection
+from pipeline.tools.restock_predictor import run_restock_prediction
+from pipeline.tools.revenue_forecaster import run_revenue_forecast
 from utils.translator import translate, normalize_lang
 
 load_dotenv()
@@ -67,6 +69,55 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# ------------------------------------------------------------------
+# Config & limits (all overridable via environment)
+# ------------------------------------------------------------------
+
+MAX_UPLOAD_BYTES = int(os.environ.get("MAX_UPLOAD_MB", "5")) * 1024 * 1024
+MAX_ROWS = int(os.environ.get("MAX_ROWS", "200000"))
+SESSION_TTL_SECONDS = int(os.environ.get("SESSION_TTL_SECONDS", "3600"))
+RATE_LIMIT_PER_MIN = int(os.environ.get("RATE_LIMIT_PER_MIN", "20"))
+
+# Optional shared API key. When API_KEY is set, every data route requires a
+# matching X-API-Key header. Unset (the default) leaves the API open so the
+# public demo keeps working; set it in any real deployment.
+API_KEY = os.environ.get("API_KEY", "").strip()
+
+
+def require_api_key(x_api_key: str | None = Header(default=None)) -> None:
+    """Gate data routes behind a shared API key when one is configured."""
+    if API_KEY and x_api_key != API_KEY:
+        raise HTTPException(status_code=401, detail="Invalid or missing API key.")
+
+
+_rate_hits: dict[str, deque] = {}
+
+
+def rate_limit(request: Request) -> None:
+    """In-process sliding-window rate limit, per client IP.
+
+    Guards the LLM / compute-heavy routes against abuse and runaway Groq cost.
+    In-process only: with more than one instance this must move to a shared
+    store (e.g. Redis). Disabled when RATE_LIMIT_PER_MIN <= 0.
+    """
+    if RATE_LIMIT_PER_MIN <= 0:
+        return
+    ip = request.client.host if request.client else "unknown"
+    now = time.time()
+    hits = _rate_hits.setdefault(ip, deque())
+    while hits and now - hits[0] > 60:
+        hits.popleft()
+    if len(hits) >= RATE_LIMIT_PER_MIN:
+        raise HTTPException(
+            status_code=429,
+            detail="Too many requests. Please slow down and retry shortly.",
+        )
+    hits.append(now)
+
+
+# Shared dependency set for data routes: auth gate + rate limit.
+PROTECTED = [Depends(require_api_key), Depends(rate_limit)]
 
 # ------------------------------------------------------------------
 # In-memory session store
@@ -127,6 +178,9 @@ def _get_session(session_id: str) -> dict:
     session = SESSIONS.get(session_id)
     if session is None:
         raise HTTPException(status_code=404, detail="Session not found. Upload data again.")
+    if SESSION_TTL_SECONDS > 0 and (time.time() - session.get("created_at", 0)) > SESSION_TTL_SECONDS:
+        _evict_session(session_id)
+        raise HTTPException(status_code=404, detail="Session expired. Upload data again.")
     return session
 
 
@@ -135,6 +189,11 @@ def _build_session(csv_path: str) -> str:
     pipeline = DataIngestionPipeline()
     df = pipeline.load_csv(csv_path)
     df = pipeline.clean_data(df)
+    if len(df) > MAX_ROWS:
+        raise ValueError(
+            f"Dataset too large: {len(df):,} rows (limit {MAX_ROWS:,}). "
+            "Please upload a smaller date range."
+        )
     df = pipeline.add_features(df)
     metrics = pipeline.get_summary_stats(df)
     chunks = pipeline.to_text_chunks(df)
@@ -145,7 +204,9 @@ def _build_session(csv_path: str) -> str:
     vsm.build_store(chunks)
 
     agent = BizMindAgent(df, vsm)
-    SESSIONS[session_id] = {"df": df, "metrics": metrics, "agent": agent}
+    SESSIONS[session_id] = {
+        "df": df, "metrics": metrics, "agent": agent, "created_at": time.time(),
+    }
     _enforce_session_cap()
     logger.info("Session %s built. Rows: %d (live sessions: %d)",
                 session_id[:8], len(df), len(SESSIONS))
@@ -243,7 +304,7 @@ def health():
     return {"status": "ok", "sessions": len(SESSIONS)}
 
 
-@app.post("/api/demo")
+@app.post("/api/demo", dependencies=PROTECTED)
 def load_demo():
     demo_path = os.path.join(os.path.dirname(__file__), "..", "data", "mock_store.csv")
     demo_path = os.path.abspath(demo_path)
@@ -255,34 +316,57 @@ def load_demo():
     return {"session_id": session_id, **payload}
 
 
-@app.post("/api/upload")
+@app.post("/api/upload", dependencies=PROTECTED)
 async def upload(file: UploadFile = File(...)):
-    if not file.filename.lower().endswith(".csv"):
+    if not (file.filename or "").lower().endswith(".csv"):
         raise HTTPException(status_code=400, detail="Please upload a .csv file.")
 
+    # Stream to a temp file with a hard size cap so a huge upload can't OOM us.
     suffix = os.path.splitext(file.filename)[1] or ".csv"
+    too_large = False
     with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as tmp:
-        tmp.write(await file.read())
         tmp_path = tmp.name
+        size = 0
+        while True:
+            chunk = await file.read(1024 * 1024)
+            if not chunk:
+                break
+            size += len(chunk)
+            if size > MAX_UPLOAD_BYTES:
+                too_large = True
+                break
+            tmp.write(chunk)
+
+    if too_large:
+        os.unlink(tmp_path)
+        raise HTTPException(
+            status_code=413,
+            detail=f"File too large (max {MAX_UPLOAD_BYTES // (1024 * 1024)} MB).",
+        )
+
     try:
         session_id = _build_session(tmp_path)
+    except ValueError as exc:
+        # Expected, user-facing validation errors (bad schema, too big, empty).
+        raise HTTPException(status_code=400, detail=str(exc))
     except Exception as exc:
         logger.error("Upload failed: %s", exc, exc_info=True)
         raise HTTPException(status_code=400, detail=f"Could not process CSV: {exc}")
     finally:
-        os.unlink(tmp_path)
+        if os.path.exists(tmp_path):
+            os.unlink(tmp_path)
 
     payload = _dashboard_payload(SESSIONS[session_id])
     return {"session_id": session_id, **payload}
 
 
-@app.get("/api/dashboard/{session_id}")
+@app.get("/api/dashboard/{session_id}", dependencies=[Depends(require_api_key)])
 def dashboard(session_id: str):
     session = _get_session(session_id)
     return _dashboard_payload(session)
 
 
-@app.post("/api/chat")
+@app.post("/api/chat", dependencies=PROTECTED)
 def chat(req: ChatRequest):
     session = _get_session(req.session_id)
     agent: BizMindAgent = session["agent"]
@@ -296,16 +380,14 @@ def chat(req: ChatRequest):
     return {"answer": answer, "trace": trace}
 
 
-@app.get("/api/alerts/{session_id}")
+@app.get("/api/alerts/{session_id}", dependencies=PROTECTED)
 def alerts(session_id: str, language: str = "en"):
     session = _get_session(session_id)
     df = session["df"]
     lang = normalize_lang(language)
 
-    set_anom(df)
-    anomalies_raw = detect_anomalies.invoke({"product_name": "all"})
-    set_rest(df)
-    restock_raw = predict_restock.invoke({"product_name": "all"})
+    anomalies_raw = run_anomaly_detection(df, "all")
+    restock_raw = run_restock_prediction(df, "all")
 
     if lang == "hi":
         anomalies_raw = translate(anomalies_raw, "hi")
@@ -317,17 +399,14 @@ def alerts(session_id: str, language: str = "en"):
     }
 
 
-@app.post("/api/report/{session_id}")
+@app.post("/api/report/{session_id}", dependencies=PROTECTED)
 def report(session_id: str):
     session = _get_session(session_id)
     df = session["df"]
 
-    set_rev(df)
-    forecast = forecast_revenue.invoke({"timeframe": "next week"})
-    set_anom(df)
-    anom = detect_anomalies.invoke({"product_name": "all"})
-    set_rest(df)
-    restk = predict_restock.invoke({"product_name": "all"})
+    forecast = run_revenue_forecast(df, "next week")
+    anom = run_anomaly_detection(df, "all")
+    restk = run_restock_prediction(df, "all")
 
     insights_text = (
         f"Next Week Forecast:\n{forecast}\n\n"
@@ -343,7 +422,7 @@ def report(session_id: str):
     )
 
 
-@app.post("/api/translate")
+@app.post("/api/translate", dependencies=PROTECTED)
 def translate_text(req: TranslateRequest):
     return {"text": translate(req.text, req.target_lang)}
 

@@ -11,9 +11,9 @@ from pipeline.ingestion import DataIngestionPipeline
 from pipeline.vector_store import VectorStoreManager
 from pipeline.agent import BizMindAgent
 from pipeline.report import generate_weekly_report
-from pipeline.tools.anomaly_detector import detect_anomalies, set_context_df as set_anom
-from pipeline.tools.restock_predictor import predict_restock, set_context_df as set_rest
-from pipeline.tools.revenue_forecaster import forecast_revenue, set_context_df as set_rev
+from pipeline.tools.anomaly_detector import run_anomaly_detection
+from pipeline.tools.restock_predictor import run_restock_prediction
+from pipeline.tools.revenue_forecaster import run_revenue_forecast
 
 # ------------------------------------------------------------------
 # Bootstrap
@@ -275,8 +275,7 @@ with tab3:
 
     st.subheader("🔬 Anomaly Detection")
     with st.spinner("Running anomaly detection…"):
-        set_anom(df)
-        anomalies = detect_anomalies.invoke({"product_name": "all"})
+        anomalies = run_anomaly_detection(df, "all")
 
     if "No significant" in anomalies or "Error" in anomalies:
         st.info(anomalies)
@@ -295,8 +294,7 @@ with tab3:
 
     st.subheader("📦 Restock Predictions")
     with st.spinner("Running restock predictor…"):
-        set_rest(df)
-        restock_info = predict_restock.invoke({"product_name": "all"})
+        restock_info = run_restock_prediction(df, "all")
 
     if "No restock urgency" in restock_info or "Error" in restock_info:
         st.info(restock_info)
@@ -322,10 +320,9 @@ with tab4:
 
     if st.button("Generate PDF Report", type="primary"):
         with st.spinner("Compiling insights and generating PDF…"):
-            set_rev(df)
-            forecast = forecast_revenue.invoke({"timeframe": "next week"})
-            anom = detect_anomalies.invoke({"product_name": "all"})
-            restk = predict_restock.invoke({"product_name": "all"})
+            forecast = run_revenue_forecast(df, "next week")
+            anom = run_anomaly_detection(df, "all")
+            restk = run_restock_prediction(df, "all")
 
             insights_text = (
                 f"Next Week Forecast:\n{forecast}\n\n"

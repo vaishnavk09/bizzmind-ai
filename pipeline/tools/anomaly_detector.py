@@ -1,19 +1,14 @@
 from langchain.tools import tool
 import pandas as pd
-import numpy as np
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
     from pipeline.tools.base import ToolContext
 
-_CONTEXT_DF = None
 
-def set_context_df(df: pd.DataFrame):
-    global _CONTEXT_DF
-    _CONTEXT_DF = df
-
-
-def _run_detection(df: pd.DataFrame, product_name: str) -> str:
+def run_anomaly_detection(df: pd.DataFrame, product_name: str) -> str:
+    """Pure, session-safe anomaly detection. Takes the dataframe explicitly —
+    no module-level state, so it is safe under concurrent requests."""
     df = df.copy()
     if product_name.lower() != "all":
         df = df[df["product"].str.lower() == product_name.lower()]
@@ -68,18 +63,6 @@ def make_anomaly_tool(ctx: "ToolContext"):
         """
         if ctx.df is None or ctx.df.empty:
             return "Error: No data available."
-        return _run_detection(ctx.df, product_name)
+        return run_anomaly_detection(ctx.df, product_name)
 
     return detect_anomalies
-
-
-@tool
-def detect_anomalies(product_name: str) -> str:
-    """
-    Detects unusual sales spikes or drops for a product.
-    Uses z-score and percentage-change over a rolling 4-week window.
-    Input: product name or 'all'.
-    """
-    if _CONTEXT_DF is None or _CONTEXT_DF.empty:
-        return "Error: No data available."
-    return _run_detection(_CONTEXT_DF, product_name)

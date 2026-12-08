@@ -1,16 +1,10 @@
 from langchain.tools import tool
-import pandas as pd
 import numpy as np
+import pandas as pd
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
     from pipeline.tools.base import ToolContext
-
-_CONTEXT_DF = None
-
-def set_context_df(df: pd.DataFrame):
-    global _CONTEXT_DF
-    _CONTEXT_DF = df
 
 
 def _bootstrap_ci(values: np.ndarray, n_boot: int = 500, ci: float = 0.90) -> tuple[float, float]:
@@ -21,7 +15,9 @@ def _bootstrap_ci(values: np.ndarray, n_boot: int = 500, ci: float = 0.90) -> tu
     return float(np.quantile(boot_means, alpha)), float(np.quantile(boot_means, 1 - alpha))
 
 
-def _run_forecast(df: pd.DataFrame, timeframe: str) -> str:
+def run_revenue_forecast(df: pd.DataFrame, timeframe: str) -> str:
+    """Pure, session-safe revenue forecast. Takes the dataframe explicitly —
+    no module-level state, so it is safe under concurrent requests."""
     if "week" in timeframe.lower():
         freq, period_name, trend_periods = "W-MON", "week", 4
     elif "month" in timeframe.lower():
@@ -72,18 +68,6 @@ def make_forecast_tool(ctx: "ToolContext"):
         """
         if ctx.df is None or ctx.df.empty:
             return "Error: No data available."
-        return _run_forecast(ctx.df, timeframe)
+        return run_revenue_forecast(ctx.df, timeframe)
 
     return forecast_revenue
-
-
-@tool
-def forecast_revenue(timeframe: str) -> str:
-    """
-    Predicts next week or next month revenue using linear regression
-    with a 90% bootstrap confidence interval.
-    Input: 'next week' or 'next month'.
-    """
-    if _CONTEXT_DF is None or _CONTEXT_DF.empty:
-        return "Error: No data available."
-    return _run_forecast(_CONTEXT_DF, timeframe)
