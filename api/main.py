@@ -16,7 +16,7 @@ import uuid
 import shutil
 import logging
 import tempfile
-from collections import deque
+from collections import OrderedDict, deque
 
 from dotenv import load_dotenv
 from fastapi import (
@@ -25,14 +25,15 @@ from fastapi import (
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
+from starlette.background import BackgroundTask
 from pydantic import BaseModel
 
 from pipeline.ingestion import DataIngestionPipeline
 from pipeline.vector_store import VectorStoreManager
 from pipeline.agent import BizMindAgent
 from pipeline.report import generate_weekly_report
-from pipeline.tools.anomaly_detector import run_anomaly_detection
-from pipeline.tools.restock_predictor import run_restock_prediction
+from pipeline.tools.anomaly_detector import run_anomaly_detection, detect_anomalies_structured
+from pipeline.tools.restock_predictor import run_restock_prediction, predict_restock_structured
 from pipeline.tools.revenue_forecaster import run_revenue_forecast
 from utils.translator import translate, normalize_lang
 
@@ -123,14 +124,17 @@ PROTECTED = [Depends(require_api_key), Depends(rate_limit)]
 # In-memory session store
 # ------------------------------------------------------------------
 
-# session_id -> {"df": DataFrame, "metrics": dict, "agent": BizMindAgent}
-SESSIONS: dict[str, dict] = {}
+# session_id -> {"df", "metrics", "agent", "created_at", "last_seen"}.
+# OrderedDict so we can track recency: most-recently-used moves to the end,
+# so eviction (from the front) removes the least-recently-used session.
+SESSIONS: "OrderedDict[str, dict]" = OrderedDict()
 
 # Cap how many sessions we hold in memory at once. Each session keeps a
-# dataframe + agent (and an on-disk FAISS index), so without a cap a long-lived
-# instance leaks memory and disk as people try the demo. Oldest is evicted
-# first. Override with MAX_SESSIONS.
-MAX_SESSIONS = int(os.environ.get("MAX_SESSIONS", "3"))
+# dataframe + agent (and a lazily-built on-disk FAISS index), so without a cap a
+# long-lived instance leaks memory and disk. Eviction is least-recently-used:
+# an active user is never bumped by a newcomer — only the most idle session goes.
+# Combined with the idle TTL below. Override with MAX_SESSIONS.
+MAX_SESSIONS = int(os.environ.get("MAX_SESSIONS", "50"))
 
 
 def _evict_session(session_id: str) -> None:
@@ -145,11 +149,11 @@ def _evict_session(session_id: str) -> None:
 
 
 def _enforce_session_cap() -> None:
-    """Evict the oldest sessions until we're within MAX_SESSIONS."""
+    """Evict least-recently-used sessions until we're within MAX_SESSIONS."""
     while len(SESSIONS) > MAX_SESSIONS:
-        oldest = next(iter(SESSIONS))
-        logger.info("Evicting oldest session %s (cap %d).", oldest[:8], MAX_SESSIONS)
-        _evict_session(oldest)
+        lru = next(iter(SESSIONS))  # front = least recently used
+        logger.info("Evicting least-recently-used session %s (cap %d).", lru[:8], MAX_SESSIONS)
+        _evict_session(lru)
 
 DAY_ORDER = ["Monday", "Tuesday", "Wednesday", "Thursday",
              "Friday", "Saturday", "Sunday"]
@@ -178,9 +182,13 @@ def _get_session(session_id: str) -> dict:
     session = SESSIONS.get(session_id)
     if session is None:
         raise HTTPException(status_code=404, detail="Session not found. Upload data again.")
-    if SESSION_TTL_SECONDS > 0 and (time.time() - session.get("created_at", 0)) > SESSION_TTL_SECONDS:
+    # Idle timeout: expire only after SESSION_TTL_SECONDS of *inactivity*, so an
+    # actively-used session never expires out from under the user.
+    if SESSION_TTL_SECONDS > 0 and (time.time() - session.get("last_seen", 0)) > SESSION_TTL_SECONDS:
         _evict_session(session_id)
-        raise HTTPException(status_code=404, detail="Session expired. Upload data again.")
+        raise HTTPException(status_code=404, detail="Session expired after inactivity. Upload data again.")
+    session["last_seen"] = time.time()
+    SESSIONS.move_to_end(session_id)  # mark most-recently-used for LRU eviction
     return session
 
 
@@ -204,8 +212,10 @@ def _build_session(csv_path: str) -> str:
     vsm.build_store(chunks)
 
     agent = BizMindAgent(df, vsm)
+    now = time.time()
     SESSIONS[session_id] = {
-        "df": df, "metrics": metrics, "agent": agent, "created_at": time.time(),
+        "df": df, "metrics": metrics, "agent": agent,
+        "created_at": now, "last_seen": now,
     }
     _enforce_session_cap()
     logger.info("Session %s built. Rows: %d (live sessions: %d)",
@@ -275,24 +285,6 @@ def _dashboard_payload(session: dict) -> dict:
             "category_performance": category_performance,
         },
     }
-
-
-def _alert_lines(text: str) -> list[dict]:
-    """Turn a newline-delimited tool output into tagged alert lines."""
-    lines = []
-    for raw in text.splitlines():
-        line = raw.strip()
-        if not line:
-            continue
-        upper = line.upper()
-        if "HIGH" in upper or "RESTOCK NOW" in upper:
-            severity = "high"
-        elif "MEDIUM" in upper or "ORDER WITHIN" in upper:
-            severity = "medium"
-        else:
-            severity = "low"
-        lines.append({"severity": severity, "text": line})
-    return lines
 
 
 # ------------------------------------------------------------------
@@ -386,17 +378,18 @@ def alerts(session_id: str, language: str = "en"):
     df = session["df"]
     lang = normalize_lang(language)
 
-    anomalies_raw = run_anomaly_detection(df, "all")
-    restock_raw = run_restock_prediction(df, "all")
+    # Severity comes straight from the structured records (computed from the
+    # statistics), not guessed by parsing display text.
+    anomalies = detect_anomalies_structured(df, "all")
+    restock = predict_restock_structured(df, "all")
 
     if lang == "hi":
-        anomalies_raw = translate(anomalies_raw, "hi")
-        restock_raw = translate(restock_raw, "hi")
+        for item in anomalies:
+            item["text"] = translate(item["text"], "hi")
+        for item in restock:
+            item["text"] = translate(item["text"], "hi")
 
-    return {
-        "anomalies": _alert_lines(anomalies_raw),
-        "restock": _alert_lines(restock_raw),
-    }
+    return {"anomalies": anomalies, "restock": restock}
 
 
 @app.post("/api/report/{session_id}", dependencies=PROTECTED)
@@ -415,10 +408,12 @@ def report(session_id: str):
     )
     pdf_path = generate_weekly_report(df, insights_text)
     logger.info("PDF report generated: %s", pdf_path)
+    # Delete the unique temp PDF after it's streamed, so reports/ doesn't grow.
     return FileResponse(
         pdf_path,
         media_type="application/pdf",
-        filename=os.path.basename(pdf_path),
+        filename="BizMind_Weekly_Report.pdf",
+        background=BackgroundTask(os.remove, pdf_path),
     )
 
 

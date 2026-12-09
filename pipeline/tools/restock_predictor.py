@@ -6,16 +6,21 @@ if TYPE_CHECKING:
     from pipeline.tools.base import ToolContext
 
 
-def run_restock_prediction(df: pd.DataFrame, product_name: str) -> str:
-    """Pure, session-safe restock estimation. Takes the dataframe explicitly —
-    no module-level state, so it is safe under concurrent requests."""
+def predict_restock_structured(df: pd.DataFrame, product_name: str = "all") -> list[dict]:
+    """Return restock estimates as structured records: [{"severity", "text", "days_left"}].
+
+    Severity is derived here from days-until-stockout, so callers never guess it
+    from display text. For 'all', only urgent/soon items are returned; a healthy
+    item is included only when that specific product was requested.
+    """
     df = df.copy()
-    if product_name.lower() != "all":
+    specific = product_name.lower() != "all"
+    if specific:
         df = df[df["product"].str.lower() == product_name.lower()]
         if df.empty:
-            return f"No data found for product: {product_name}."
+            return []
 
-    predictions = []
+    predictions: list[dict] = []
     for product in df["product"].unique():
         prod = df[df["product"] == product]
 
@@ -32,13 +37,25 @@ def run_restock_prediction(df: pd.DataFrame, product_name: str) -> str:
         days_left = int(estimated_stock / avg_daily) if avg_daily > 0 else 999
 
         if days_left <= 7:
-            predictions.append(f"{product}: ~{days_left}d left. ⚠️  RESTOCK NOW.")
+            predictions.append({"severity": "high", "days_left": days_left,
+                                "text": f"{product}: ~{days_left}d left. ⚠️  RESTOCK NOW."})
         elif days_left <= 14:
-            predictions.append(f"{product}: ~{days_left}d left. Order within a week.")
-        elif product_name.lower() != "all":
-            predictions.append(f"{product}: ~{days_left}d left. Stock is healthy.")
+            predictions.append({"severity": "medium", "days_left": days_left,
+                                "text": f"{product}: ~{days_left}d left. Order within a week."})
+        elif specific:
+            predictions.append({"severity": "low", "days_left": days_left,
+                                "text": f"{product}: ~{days_left}d left. Stock is healthy."})
 
-    return "\n".join(predictions) if predictions else "No restock urgency detected."
+    return predictions
+
+
+def run_restock_prediction(df: pd.DataFrame, product_name: str) -> str:
+    """String form for the agent tool. Session-safe (no module state)."""
+    if product_name.lower() != "all":
+        if df[df["product"].str.lower() == product_name.lower()].empty:
+            return f"No data found for product: {product_name}."
+    items = predict_restock_structured(df, product_name)
+    return "\n".join(i["text"] for i in items) if items else "No restock urgency detected."
 
 
 def make_restock_tool(ctx: "ToolContext"):

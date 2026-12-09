@@ -1,4 +1,5 @@
 import os
+import uuid
 import datetime
 from reportlab.lib.pagesizes import letter
 from reportlab.lib import colors
@@ -10,9 +11,12 @@ def generate_weekly_report(df, insights: str, filename=None):
     Generates a PDF report using ReportLab.
     """
     if not filename:
-        date_str = datetime.datetime.now().strftime("%Y%m%d")
-        os.makedirs(os.path.join(os.path.dirname(__file__), "..", "reports"), exist_ok=True)
-        filename = os.path.join(os.path.dirname(__file__), "..", "reports", f"weekly_report_{date_str}.pdf")
+        # Unique per report (timestamp + short uuid) so concurrent or same-day
+        # reports from different users never overwrite each other.
+        ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+        reports_dir = os.path.join(os.path.dirname(__file__), "..", "reports")
+        os.makedirs(reports_dir, exist_ok=True)
+        filename = os.path.join(reports_dir, f"weekly_report_{ts}_{uuid.uuid4().hex[:8]}.pdf")
         
     doc = SimpleDocTemplate(filename, pagesize=letter)
     styles = getSampleStyleSheet()

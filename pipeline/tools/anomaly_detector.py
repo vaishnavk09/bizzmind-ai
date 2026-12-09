@@ -6,14 +6,18 @@ if TYPE_CHECKING:
     from pipeline.tools.base import ToolContext
 
 
-def run_anomaly_detection(df: pd.DataFrame, product_name: str) -> str:
-    """Pure, session-safe anomaly detection. Takes the dataframe explicitly —
-    no module-level state, so it is safe under concurrent requests."""
+def detect_anomalies_structured(df: pd.DataFrame, product_name: str = "all") -> list[dict]:
+    """Return anomalies as structured records: [{"severity", "text"}].
+
+    Severity is computed here from the statistics, so callers (e.g. the API)
+    never have to guess it by parsing display text. Returns [] when there is no
+    matching data or no significant anomaly.
+    """
     df = df.copy()
     if product_name.lower() != "all":
         df = df[df["product"].str.lower() == product_name.lower()]
         if df.empty:
-            return f"No data found for product: {product_name}."
+            return []
 
     weekly_sales = (
         df.groupby([pd.Grouper(key="date", freq="W-MON"), "product"])["quantity_sold"]
@@ -21,7 +25,7 @@ def run_anomaly_detection(df: pd.DataFrame, product_name: str) -> str:
         .reset_index()
     )
 
-    anomalies = []
+    anomalies: list[dict] = []
     for product in weekly_sales["product"].unique():
         prod_data = weekly_sales[weekly_sales["product"] == product].sort_values("date")
         if len(prod_data) < 2:
@@ -41,14 +45,26 @@ def run_anomaly_detection(df: pd.DataFrame, product_name: str) -> str:
         pct = ((qty - mean) / mean) * 100
 
         if abs(z) > 2 or abs(pct) > 40:
-            severity = "HIGH" if abs(pct) > 60 else ("MEDIUM" if abs(pct) > 40 else "LOW")
+            severity = "high" if abs(pct) > 60 else ("medium" if abs(pct) > 40 else "low")
             direction = "dropped" if pct < 0 else "spiked"
-            anomalies.append(
-                f"ANOMALY [{severity}]: {product} sales {direction} {abs(pct):.0f}% "
-                f"vs 4-week avg (z={z:.1f})."
-            )
+            anomalies.append({
+                "severity": severity,
+                "text": (
+                    f"ANOMALY [{severity.upper()}]: {product} sales {direction} {abs(pct):.0f}% "
+                    f"vs 4-week avg (z={z:.1f})."
+                ),
+            })
 
-    return "\n".join(anomalies) if anomalies else "No significant anomalies detected."
+    return anomalies
+
+
+def run_anomaly_detection(df: pd.DataFrame, product_name: str) -> str:
+    """String form for the agent tool. Session-safe (no module state)."""
+    if product_name.lower() != "all":
+        if df[df["product"].str.lower() == product_name.lower()].empty:
+            return f"No data found for product: {product_name}."
+    items = detect_anomalies_structured(df, product_name)
+    return "\n".join(i["text"] for i in items) if items else "No significant anomalies detected."
 
 
 def make_anomaly_tool(ctx: "ToolContext"):
