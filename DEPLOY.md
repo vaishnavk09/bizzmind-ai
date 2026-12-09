@@ -62,11 +62,3 @@ fly secrets set GROQ_API_KEY=your_key_here
 fly scale memory 2048             # ensure 2 GB
 fly deploy
 ```
-
----
-
-## Note on the Streamlit app
-
-`app.py` (the original Streamlit UI) is independent of this deploy. If you want
-that hosted instead, Streamlit Community Cloud runs it directly from the repo —
-but it is a separate service from the React build above.

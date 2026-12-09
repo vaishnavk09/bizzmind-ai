@@ -31,7 +31,7 @@ DataIngestionPipeline          ← clean, feature-engineer, chunk
                  │
          BizMindAgent  (LangGraph ReAct, Groq Llama 3.3-70b)
                  │
-        Streamlit UI  (Dashboard / Chat / Alerts / Report)
+   FastAPI + React UI  (Dashboard / Chat / Alerts / Report)
 ```
 
 ---
@@ -56,14 +56,14 @@ cp .env.example .env
 # 5. (Optional) Generate demo data
 python data/generate_mock.py
 
-# 6. Launch the app
-streamlit run app.py
+# 6. Run the backend (the React UI lives in ./frontend — see "Frontend" below)
+uvicorn api.main:app --reload --port 8000
 ```
 
-### React frontend (optional)
+### Frontend
 
-A Vite + React + TypeScript interface is available alongside Streamlit. Run the
-FastAPI backend and the dev server together:
+A Vite + React + TypeScript interface. Run the FastAPI backend and the Vite dev
+server together:
 
 ```bash
 # Backend (from bizzmind-ai/)
@@ -108,7 +108,9 @@ python -m eval.rag_eval
 
 ```
 bizzmind-ai/
-├── app.py                      # Streamlit entrypoint
+├── api/
+│   └── main.py                 # FastAPI backend (serves API + React build)
+├── frontend/                   # Vite + React + TypeScript UI
 ├── requirements.txt
 ├── .env.example
 ├── pipeline/

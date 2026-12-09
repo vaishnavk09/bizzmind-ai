@@ -21,7 +21,7 @@ const en: Dict = {
   "landing.upload": "Upload sales CSV",
   "landing.demo": "Try sample data",
   "landing.loading": "Preparing your workspace…",
-  "landing.format": "Expected columns: date, product, quantity_sold, unit_price, customer_id, category, payment_mode",
+  "landing.format": "Needs a date plus quantity & price (or a total amount). Product, customer, category and payment mode are optional — common column names like Qty, Price, Order Date are recognised.",
 
   "dash.overview": "Business overview",
   "dash.range": "Period",
@@ -88,7 +88,7 @@ const hi: Dict = {
   "landing.upload": "बिक्री CSV अपलोड करें",
   "landing.demo": "नमूना डेटा आज़माएँ",
   "landing.loading": "आपका कार्यक्षेत्र तैयार हो रहा है…",
-  "landing.format": "अपेक्षित कॉलम: date, product, quantity_sold, unit_price, customer_id, category, payment_mode",
+  "landing.format": "तारीख और मात्रा व कीमत (या कुल राशि) ज़रूरी है। उत्पाद, ग्राहक, श्रेणी और भुगतान का तरीका वैकल्पिक हैं — Qty, Price, Order Date जैसे आम कॉलम नाम पहचाने जाते हैं।",
 
   "dash.overview": "व्यापार का विवरण",
   "dash.range": "अवधि",

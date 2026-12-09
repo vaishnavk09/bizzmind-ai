@@ -1,18 +1,76 @@
 import logging
+import re
 
 import pandas as pd
 
 logger = logging.getLogger(__name__)
 
-# Columns the whole pipeline (features, charts, tools) depends on.
+# Canonical columns the whole pipeline (features, charts, tools) works with.
+# Only `date` plus either (quantity_sold + unit_price) or revenue must come from
+# the user's file; the rest are filled with "Unknown" when absent.
 REQUIRED_COLUMNS = [
     "date", "product", "quantity_sold", "unit_price",
     "customer_id", "category", "payment_mode",
 ]
+OPTIONAL_COLUMNS = ["product", "customer_id", "category", "payment_mode"]
 
 # Fields a row cannot be useful without. Rows missing any of these are dropped;
 # other nulls are filled rather than discarding the whole row.
 _ESSENTIAL_FIELDS = ["date", "quantity_sold", "unit_price"]
+
+# Alternative header names (already normalised: lowercase, snake_case) that map
+# to each canonical column. First match in the file wins.
+COLUMN_ALIASES = {
+    "date": [
+        "date", "order_date", "invoice_date", "sale_date", "sales_date",
+        "transaction_date", "txn_date", "bill_date", "purchase_date", "created_at",
+        "timestamp", "datetime",
+    ],
+    "product": [
+        "product", "product_name", "item", "item_name", "sku", "product_title",
+        "description", "item_description", "article", "name",
+    ],
+    "quantity_sold": [
+        "quantity_sold", "quantity", "qty", "units", "units_sold", "qty_sold",
+        "no_of_units", "count", "pcs", "pieces",
+    ],
+    "unit_price": [
+        "unit_price", "price", "rate", "price_per_unit", "unit_cost", "selling_price",
+        "mrp", "sale_price", "item_price", "unitprice",
+    ],
+    "revenue": [
+        "revenue", "amount", "total", "total_amount", "sales", "sales_amount",
+        "net_amount", "line_total", "total_price", "bill_amount", "value",
+    ],
+    "customer_id": [
+        "customer_id", "customer", "customer_name", "cust_id", "client",
+        "client_id", "buyer", "customer_code", "user_id",
+    ],
+    "category": [
+        "category", "product_category", "item_category", "type", "segment",
+        "department", "group", "product_type",
+    ],
+    "payment_mode": [
+        "payment_mode", "payment_method", "payment", "payment_type", "mode",
+        "pay_mode", "tender", "tender_type", "mode_of_payment",
+    ],
+}
+
+
+def _normalise_header(name) -> str:
+    """'Unit Price (₹)' -> 'unit_price'; ' Order-Date ' -> 'order_date'."""
+    s = str(name).strip().lower()
+    s = re.sub(r"\(.*?\)", "", s)          # drop "(₹)", "(INR)" etc.
+    s = re.sub(r"[^a-z0-9]+", "_", s)      # spaces, dashes, dots -> _
+    return s.strip("_")
+
+
+def _to_number(series: pd.Series) -> pd.Series:
+    """Parse numbers that may contain currency symbols or thousands separators."""
+    if pd.api.types.is_numeric_dtype(series):
+        return series
+    cleaned = series.astype(str).str.replace(r"[^0-9.\-]", "", regex=True)
+    return pd.to_numeric(cleaned.replace("", None), errors="coerce")
 
 
 class DataIngestionPipeline:
@@ -37,29 +95,88 @@ class DataIngestionPipeline:
             raise ValueError("The uploaded CSV has no rows.")
         return df
 
+    def map_columns(self, df: pd.DataFrame) -> pd.DataFrame:
+        """
+        Rename the user's headers to canonical names. Matching ignores case,
+        spacing and punctuation, and accepts common aliases (qty, price,
+        order_date, ...). Columns that match nothing are kept untouched.
+        """
+        normalised = {col: _normalise_header(col) for col in df.columns}
+        rename, used = {}, set()
+        for canonical, aliases in COLUMN_ALIASES.items():
+            for alias in aliases:
+                match = next(
+                    (orig for orig, norm in normalised.items()
+                     if norm == alias and orig not in used),
+                    None,
+                )
+                if match is not None:
+                    rename[match] = canonical
+                    used.add(match)
+                    break
+        # Don't let an unmatched column collide with a canonical name.
+        df = df.drop(columns=[c for c in df.columns
+                              if c not in rename and c in rename.values()])
+        mapped = {orig: new for orig, new in rename.items() if orig != new}
+        if mapped:
+            logger.info("Mapped columns: %s", mapped)
+        return df.rename(columns=rename)
+
     def validate_columns(self, df: pd.DataFrame) -> pd.DataFrame:
-        """Ensure all required columns are present, with a clear error if not."""
-        missing = [c for c in REQUIRED_COLUMNS if c not in df.columns]
-        if missing:
+        """
+        Ensure the essential columns exist (after mapping), with a clear error
+        if not: a date, plus either quantity + unit price or a revenue/amount.
+        """
+        has_qty_price = "quantity_sold" in df.columns and "unit_price" in df.columns
+        problems = []
+        if "date" not in df.columns:
+            problems.append("a date column (e.g. date, order_date, invoice_date)")
+        if not has_qty_price and "revenue" not in df.columns:
+            problems.append(
+                "either quantity + unit price columns (e.g. qty, price) "
+                "or a total amount column (e.g. revenue, amount, total)"
+            )
+        if problems:
             raise ValueError(
-                "Your CSV is missing required column(s): "
-                f"{', '.join(missing)}. Expected columns: {', '.join(REQUIRED_COLUMNS)}."
+                "Your CSV needs " + " and ".join(problems) + ". "
+                f"Columns found: {', '.join(map(str, df.columns))}."
             )
         return df
 
     def clean_data(self, df: pd.DataFrame) -> pd.DataFrame:
         """
-        Validate schema, parse types, and clean nulls column-aware: drop a row
-        only when an *essential* field (date / quantity / price) is missing or
-        unparseable; fill other nulls instead of discarding the whole row.
+        Map headers, validate schema, parse types, and clean nulls column-aware:
+        drop a row only when an *essential* field (date / quantity / price) is
+        missing or unparseable; fill other nulls instead of discarding the row.
         """
+        df = self.map_columns(df)
         self.validate_columns(df)
         df = df.copy()
 
         # Type coercion — bad values become NaN/NaT rather than raising.
         df['date'] = pd.to_datetime(df['date'], errors='coerce')
-        df['quantity_sold'] = pd.to_numeric(df['quantity_sold'], errors='coerce')
-        df['unit_price'] = pd.to_numeric(df['unit_price'], errors='coerce')
+        if 'revenue' in df.columns:
+            df['revenue'] = _to_number(df['revenue'])
+        if 'quantity_sold' in df.columns and 'unit_price' in df.columns:
+            df['quantity_sold'] = _to_number(df['quantity_sold'])
+            df['unit_price'] = _to_number(df['unit_price'])
+        elif 'quantity_sold' in df.columns:
+            # Quantity + total: derive the unit price.
+            df['quantity_sold'] = _to_number(df['quantity_sold'])
+            df['unit_price'] = df['revenue'] / df['quantity_sold'].where(df['quantity_sold'] != 0)
+        else:
+            # Only a total amount per row: treat each row as one unit.
+            if 'unit_price' in df.columns:
+                df['unit_price'] = _to_number(df['unit_price'])
+                df['quantity_sold'] = df['revenue'] / df['unit_price'].where(df['unit_price'] != 0)
+            else:
+                df['quantity_sold'] = 1
+                df['unit_price'] = df['revenue']
+
+        # Fill in optional columns the file doesn't have.
+        for col in OPTIONAL_COLUMNS:
+            if col not in df.columns:
+                df[col] = "Unknown"
 
         # Drop only rows missing an essential field; keep the rest.
         before = len(df)
@@ -90,9 +207,14 @@ class DataIngestionPipeline:
             df['month_name'] = df['date'].dt.month_name()
             df['is_weekend'] = df['date'].dt.dayofweek >= 5
 
-        if 'revenue' not in df.columns and 'quantity_sold' in df.columns and 'unit_price' in df.columns:
-            df['revenue'] = df['quantity_sold'] * df['unit_price']
-            
+        if 'quantity_sold' in df.columns and 'unit_price' in df.columns:
+            computed = df['quantity_sold'] * df['unit_price']
+            if 'revenue' not in df.columns:
+                df['revenue'] = computed
+            else:
+                # Keep the file's own totals; fill gaps from qty * price.
+                df['revenue'] = df['revenue'].fillna(computed)
+
         return df
 
     def get_summary_stats(self, df: pd.DataFrame) -> dict:

@@ -1,9 +1,9 @@
 """FastAPI backend for the BizMind AI React frontend.
 
-Wraps the existing ingestion / agent / tools / report pipeline behind a small
-JSON + multipart API. State (dataframe, metrics, agent) is held in memory per
-session id, mirroring the Streamlit session model. This is intended for local,
-single-user use.
+Wraps the ingestion / agent / tools / report pipeline behind a small JSON +
+multipart API and serves the React build. State (dataframe, metrics, agent) is
+held in memory per session id, capped and TTL-evicted. For a single instance;
+horizontal scaling needs a shared session store (e.g. Redis).
 
 Run with:
     uvicorn api.main:app --reload --port 8000

@@ -19,11 +19,7 @@ rank-bm25>=0.2
 pandas>=2.2
 numpy>=1.26
 
-# Web app & visualisation
-streamlit>=1.35
-plotly>=5.20
-
-# React frontend backend API
+# Web API (serves the React build + JSON endpoints)
 fastapi>=0.110
 uvicorn[standard]>=0.29
 python-multipart>=0.0.9
