@@ -1,9 +1,16 @@
 import logging
+import os
 import re
 
 import pandas as pd
 
 logger = logging.getLogger(__name__)
+
+# Cap how many rows get embedded for RAG. One chunk per transaction does not
+# scale (embedding memory + FAISS build time) and was a source of memory spikes
+# on large datasets; the most recent rows are the most useful for semantic
+# questions, and exact aggregates come from the deterministic tools anyway.
+MAX_RAG_ROWS = int(os.environ.get("MAX_RAG_ROWS", "1500"))
 
 # Canonical columns the whole pipeline (features, charts, tools) works with.
 # Only `date` plus either (quantity_sold + unit_price) or revenue must come from
@@ -248,7 +255,14 @@ class DataIngestionPipeline:
         """
         Converts rows to text chunks for FAISS indexing.
         Format: 'On {date}, {customer_id} bought {qty} units of {product} ({category}) for ₹{revenue} via {payment_mode}'
+
+        Only the most recent MAX_RAG_ROWS rows are embedded, to bound memory and
+        index-build time on large datasets.
         """
+        if len(df) > MAX_RAG_ROWS and "date" in df.columns:
+            df = df.sort_values("date").tail(MAX_RAG_ROWS)
+            logger.info("RAG chunks capped to most recent %d rows.", MAX_RAG_ROWS)
+
         chunks = []
         for _, row in df.iterrows():
             date_str = row['date'].strftime('%Y-%m-%d') if pd.notnull(row.get('date')) else 'Unknown date'

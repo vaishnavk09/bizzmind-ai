@@ -74,6 +74,11 @@ class BizMindAgent:
 
         self.memory = InMemorySaver()
         self._tool_calls: list[dict] = []   # accumulates trace per session
+        # Per-thread "generation" salt. If a thread's checkpoint gets into a bad
+        # state (e.g. a turn failed after the model requested a tool, leaving an
+        # AIMessage tool_call with no ToolMessage -> INVALID_CHAT_HISTORY), we
+        # bump the salt to abandon that history and continue on a clean thread.
+        self._thread_salt: dict[str, int] = {}
         self.agent = self._setup_agent()
 
     def _setup_agent(self):
@@ -96,28 +101,48 @@ class BizMindAgent:
         logger.info("BizMindAgent initialized with %d tools.", len(tools))
         return agent_executor
 
+    def _effective_thread(self, thread_id: str) -> str:
+        """Thread id combined with its current recovery generation."""
+        salt = self._thread_salt.get(thread_id, 0)
+        return f"{thread_id}#{salt}" if salt else thread_id
+
     def run_query(self, question: str, thread_id: str = "default") -> tuple[str, list[dict]]:
         """
         Runs the agent on the user question.
         Returns (answer_text, tool_trace) where tool_trace is a list of
-        {tool, input, output} dicts for the UI trace panel.
+        {tool, output} dicts for the UI trace panel.
+
+        If a run fails (e.g. a corrupted checkpoint from a previously interrupted
+        tool call), the thread is abandoned for a clean one and the query is
+        retried once, so the chat recovers instead of failing on every message.
         """
-        try:
-            config = {"configurable": {"thread_id": thread_id}}
-            response = self.agent.invoke({"messages": [("user", question)]}, config=config)
+        for attempt in (1, 2):
+            try:
+                config = {"configurable": {"thread_id": self._effective_thread(thread_id)}}
+                response = self.agent.invoke({"messages": [("user", question)]}, config=config)
 
-            messages = response.get("messages", [])
-            tool_trace = []
+                messages = response.get("messages", [])
+                tool_trace = []
+                for msg in messages:
+                    # LangGraph emits a ToolMessage for each tool call result.
+                    if hasattr(msg, "name") and hasattr(msg, "content") and msg.type == "tool":
+                        tool_trace.append({"tool": msg.name, "output": msg.content})
 
-            for msg in messages:
-                # LangGraph emits ToolMessage for each tool call result
-                if hasattr(msg, "name") and hasattr(msg, "content") and msg.type == "tool":
-                    tool_trace.append({"tool": msg.name, "output": msg.content})
+                answer = messages[-1].content if messages else "No response generated."
+                logger.info("Query answered. Tools used: %s", [t["tool"] for t in tool_trace])
+                return answer, tool_trace
 
-            answer = messages[-1].content if messages else "No response generated."
-            logger.info("Query answered. Tools used: %s", [t["tool"] for t in tool_trace])
-            return answer, tool_trace
+            except Exception as e:
+                logger.error("Agent error (attempt %d): %s", attempt, e, exc_info=True)
+                # Abandon this thread's (possibly corrupted) history and start a
+                # fresh one, so the retry runs with a clean message list.
+                self._thread_salt[thread_id] = self._thread_salt.get(thread_id, 0) + 1
+                if attempt == 2:
+                    return (
+                        "Sorry — I couldn't answer that just now. Please try asking again "
+                        "or rephrase your question.",
+                        [],
+                    )
 
-        except Exception as e:
-            logger.error("Agent error: %s", e, exc_info=True)
-            return f"Error executing query: {str(e)}", []
+        # Unreachable, but keeps type checkers happy.
+        return "No response generated.", []
