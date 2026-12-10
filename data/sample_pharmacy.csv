@@ -1,0 +1,907 @@
+﻿Bill No,Invoice Date,Item Name,Qty,Rate (₹),Customer Name,Department,Mode of Payment,Pharmacist
+INV-1001,01 Jul 2024,Hand Sanitizer 500ml,2,₹205,Meera Das,Hygiene,Cash,M. Fernandes
+INV-1002,01 Jul 2024,Hand Sanitizer 500ml,6,₹203,Anil Gupta,Hygiene,Cash,M. Fernandes
+INV-1003,01 Jul 2024,Hand Sanitizer 500ml,4,₹210,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1004,01 Jul 2024,Paracetamol 500mg (10 tabs),3,₹29,Suresh Iyer,Medicines,Cash,M. Fernandes
+INV-1005,01 Jul 2024,Face Masks (Pack of 50),3,₹358,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1006,01 Jul 2024,Face Masks (Pack of 50),2,₹353,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1007,02 Jul 2024,Hand Sanitizer 500ml,1,₹209,Kavya Reddy,Hygiene,Cash,Dr. S. Kale
+INV-1008,02 Jul 2024,Hand Sanitizer 500ml,1,₹220,Rahul Verma,Hygiene,UPI,Dr. S. Kale
+INV-1009,02 Jul 2024,Paracetamol 500mg (10 tabs),7,₹29,Walk-in,Medicines,Credit (Khata),Dr. S. Kale
+INV-1010,02 Jul 2024,Face Masks (Pack of 50),1,₹363,Pooja Desai,Hygiene,UPI,M. Fernandes
+INV-1011,02 Jul 2024,Paracetamol 500mg (10 tabs),2,₹31,Walk-in,Medicines,UPI,M. Fernandes
+INV-1012,02 Jul 2024,Face Masks (Pack of 50),1,₹359,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1013,03 Jul 2024,Hand Sanitizer 500ml,3,₹207,Pooja Desai,Hygiene,UPI,Dr. S. Kale
+INV-1014,04 Jul 2024,"Baby Diapers (M, 40)",2,₹892,Meera Das,Baby Care,Cash,M. Fernandes
+INV-1015,04 Jul 2024,Antiseptic Liquid 250ml,2,₹141,Suresh Iyer,First Aid,Cash,M. Fernandes
+INV-1016,04 Jul 2024,Protein Powder 1kg,1,"₹1,428",Walk-in,Supplements,UPI,M. Fernandes
+INV-1017,04 Jul 2024,Bandage Roll,5,₹42,Walk-in,First Aid,UPI,M. Fernandes
+INV-1018,04 Jul 2024,Face Masks (Pack of 50),2,₹365,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1019,04 Jul 2024,Cough Syrup 100ml,3,₹117,Imran Shaikh,Medicines,UPI,M. Fernandes
+INV-1020,05 Jul 2024,Bandage Roll,3,₹40,Sneha Pawar,First Aid,UPI,Dr. S. Kale
+INV-1021,05 Jul 2024,Hand Sanitizer 500ml,3,₹213,Kavya Reddy,Hygiene,Cash,M. Fernandes
+INV-1022,05 Jul 2024,Paracetamol 500mg (10 tabs),6,₹31,Sneha Pawar,Medicines,Card,M. Fernandes
+INV-1023,06 Jul 2024,Vitamin C Tablets,1,₹233,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1024,06 Jul 2024,Paracetamol 500mg (10 tabs),3,₹29,Priya Nair,Medicines,UPI,M. Fernandes
+INV-1025,07 Jul 2024,Face Masks (Pack of 50),1,₹336,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1026,07 Jul 2024,Glucometer Strips (50),1,"₹1,140",Walk-in,Devices,Cash,M. Fernandes
+INV-1027,07 Jul 2024,Antiseptic Liquid 250ml,1,₹146,Farah Khan,First Aid,UPI,Dr. S. Kale
+INV-1028,07 Jul 2024,"Baby Diapers (M, 40)",1,₹913,Walk-in,Baby Care,Card,M. Fernandes
+INV-1029,07 Jul 2024,"Baby Diapers (M, 40)",1,₹919,Vikram Joshi,Baby Care,Card,Dr. S. Kale
+INV-1030,07 Jul 2024,Antiseptic Liquid 250ml,1,₹138,Rohan Mehta,First Aid,Cash,M. Fernandes
+INV-1031,07 Jul 2024,Cough Syrup 100ml,2,₹114,Priya Nair,Medicines,UPI,M. Fernandes
+INV-1032,07 Jul 2024,Cough Syrup 100ml,1,₹117,Arjun Singh,Medicines,UPI,M. Fernandes
+INV-1033,07 Jul 2024,Protein Powder 1kg,1,"₹1,413",Walk-in,Supplements,Cash,M. Fernandes
+INV-1034,08 Jul 2024,Hand Sanitizer 500ml,1,₹202,Meera Das,Hygiene,Cash,Dr. S. Kale
+INV-1035,08 Jul 2024,Glucometer Strips (50),1,"₹1,079",Sneha Pawar,Devices,Card,Dr. S. Kale
+INV-1036,08 Jul 2024,"Baby Diapers (M, 40)",1,₹893,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1037,08 Jul 2024,Protein Powder 1kg,1,"₹1,483",Neha Kulkarni,Supplements,UPI,M. Fernandes
+INV-1038,09 Jul 2024,Antiseptic Liquid 250ml,1,₹142,Farah Khan,First Aid,UPI,M. Fernandes
+INV-1039,09 Jul 2024,"Baby Diapers (M, 40)",1,₹871,Sneha Pawar,Baby Care,UPI,Dr. S. Kale
+INV-1040,09 Jul 2024,"Baby Diapers (M, 40)",5,₹912,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1041,09 Jul 2024,Face Masks (Pack of 50),1,₹346,Farah Khan,Hygiene,UPI,Dr. S. Kale
+INV-1042,10 Jul 2024,Paracetamol 500mg (10 tabs),6,₹29,Arjun Singh,Medicines,Cash,M. Fernandes
+INV-1043,10 Jul 2024,Cough Syrup 100ml,3,₹120,Walk-in,Medicines,Cash,M. Fernandes
+INV-1044,10 Jul 2024,Glucometer Strips (50),1,"₹1,097",Walk-in,Devices,Cash,Dr. S. Kale
+INV-1045,10 Jul 2024,Protein Powder 1kg,1,"₹1,386",Walk-in,Supplements,Credit (Khata),Dr. S. Kale
+INV-1046,10 Jul 2024,Antiseptic Liquid 250ml,1,₹143,Farah Khan,First Aid,Cash,Dr. S. Kale
+INV-1047,10 Jul 2024,Hand Sanitizer 500ml,1,₹203,Walk-in,Hygiene,Card,M. Fernandes
+INV-1048,10 Jul 2024,Hand Sanitizer 500ml,1,₹205,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1049,10 Jul 2024,Antiseptic Liquid 250ml,1,₹143,Rohan Mehta,First Aid,UPI,Dr. S. Kale
+INV-1050,10 Jul 2024,Antiseptic Liquid 250ml,1,₹140,Walk-in,First Aid,Credit (Khata),Dr. S. Kale
+INV-1051,11 Jul 2024,Glucometer Strips (50),1,"₹1,071",Walk-in,Devices,UPI,M. Fernandes
+INV-1052,11 Jul 2024,Antiseptic Liquid 250ml,3,₹150,Arjun Singh,First Aid,UPI,M. Fernandes
+INV-1053,11 Jul 2024,Protein Powder 1kg,1,"₹1,487",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1054,11 Jul 2024,Bandage Roll,3,₹40,Walk-in,First Aid,Credit (Khata),Dr. S. Kale
+INV-1055,11 Jul 2024,Protein Powder 1kg,1,"₹1,494",Priya Nair,Supplements,UPI,M. Fernandes
+INV-1056,11 Jul 2024,"Baby Diapers (M, 40)",2,₹916,Walk-in,Baby Care,Cash,M. Fernandes
+INV-1057,11 Jul 2024,Hand Sanitizer 500ml,1,₹216,Arjun Singh,Hygiene,Cash,M. Fernandes
+INV-1058,12 Jul 2024,Glucometer Strips (50),2,"₹1,054",Rahul Verma,Devices,UPI,M. Fernandes
+INV-1059,12 Jul 2024,Paracetamol 500mg (10 tabs),1,₹30,Rahul Verma,Medicines,UPI,M. Fernandes
+INV-1060,12 Jul 2024,Paracetamol 500mg (10 tabs),4,₹30,Meera Das,Medicines,UPI,M. Fernandes
+INV-1061,13 Jul 2024,Paracetamol 500mg (10 tabs),6,₹31,Farah Khan,Medicines,Cash,M. Fernandes
+INV-1062,13 Jul 2024,Protein Powder 1kg,2,"₹1,474",Farah Khan,Supplements,UPI,M. Fernandes
+INV-1063,13 Jul 2024,Protein Powder 1kg,1,"₹1,420",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1064,13 Jul 2024,Hand Sanitizer 500ml,3,₹212,Farah Khan,Hygiene,Card,M. Fernandes
+INV-1065,13 Jul 2024,Antiseptic Liquid 250ml,1,₹151,Walk-in,First Aid,UPI,M. Fernandes
+INV-1066,13 Jul 2024,"Baby Diapers (M, 40)",1,₹932,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1067,13 Jul 2024,Paracetamol 500mg (10 tabs),6,₹30,Walk-in,Medicines,Cash,M. Fernandes
+INV-1068,13 Jul 2024,Protein Powder 1kg,2,"₹1,484",Suresh Iyer,Supplements,UPI,M. Fernandes
+INV-1069,13 Jul 2024,Vitamin C Tablets,1,₹243,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1070,13 Jul 2024,"Baby Diapers (M, 40)",1,₹897,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1071,13 Jul 2024,Cough Syrup 100ml,2,₹112,Walk-in,Medicines,Cash,M. Fernandes
+INV-1072,13 Jul 2024,Hand Sanitizer 500ml,2,₹202,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1073,14 Jul 2024,Protein Powder 1kg,1,"₹1,398",Walk-in,Supplements,Cash,M. Fernandes
+INV-1074,14 Jul 2024,Vitamin C Tablets,1,₹232,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1075,14 Jul 2024,Antiseptic Liquid 250ml,1,₹142,Walk-in,First Aid,UPI,M. Fernandes
+INV-1076,14 Jul 2024,Cough Syrup 100ml,2,₹119,Arjun Singh,Medicines,Credit (Khata),Dr. S. Kale
+INV-1077,14 Jul 2024,Vitamin C Tablets,1,₹244,Sneha Pawar,Supplements,UPI,Dr. S. Kale
+INV-1078,14 Jul 2024,Glucometer Strips (50),1,"₹1,150",Walk-in,Devices,Cash,M. Fernandes
+INV-1079,14 Jul 2024,Vitamin C Tablets,1,₹248,Walk-in,Supplements,Card,M. Fernandes
+INV-1080,14 Jul 2024,Bandage Roll,6,₹40,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1081,14 Jul 2024,Vitamin C Tablets,1,₹246,Arjun Singh,Supplements,Cash,M. Fernandes
+INV-1082,14 Jul 2024,Paracetamol 500mg (10 tabs),2,₹30,,Medicines,Cash,M. Fernandes
+INV-1083,15 Jul 2024,Paracetamol 500mg (10 tabs),4,₹29,Vikram Joshi,Medicines,Credit (Khata),M. Fernandes
+INV-1084,15 Jul 2024,Vitamin C Tablets,1,₹248,Rohan Mehta,Supplements,UPI,Dr. S. Kale
+INV-1085,15 Jul 2024,Protein Powder 1kg,2,"₹1,417",Walk-in,Supplements,UPI,M. Fernandes
+INV-1086,15 Jul 2024,"Baby Diapers (M, 40)",1,₹911,Walk-in,Baby Care,Card,Dr. S. Kale
+INV-1087,16 Jul 2024,Protein Powder 1kg,1,"₹1,483",Rahul Verma,Supplements,Cash,M. Fernandes
+INV-1088,16 Jul 2024,Hand Sanitizer 500ml,2,₹206,Rohan Mehta,Hygiene,Cash,Dr. S. Kale
+INV-1089,16 Jul 2024,"Baby Diapers (M, 40)",1,₹860,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1090,16 Jul 2024,Vitamin C Tablets,2,₹242,Imran Shaikh,Supplements,Cash,M. Fernandes
+INV-1091,16 Jul 2024,Protein Powder 1kg,2,"₹1,387",Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1092,16 Jul 2024,Antiseptic Liquid 250ml,1,₹145,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1093,16 Jul 2024,Glucometer Strips (50),1,"₹1,134",Walk-in,Devices,UPI,M. Fernandes
+INV-1094,16 Jul 2024,Hand Sanitizer 500ml,2,₹208,Walk-in,Hygiene,,Dr. S. Kale
+INV-1095,17 Jul 2024,Hand Sanitizer 500ml,1,₹213,Priya Nair,Hygiene,Card,M. Fernandes
+INV-1096,17 Jul 2024,Cough Syrup 100ml,3,₹114,Arjun Singh,Medicines,UPI,M. Fernandes
+INV-1097,17 Jul 2024,Cough Syrup 100ml,1,₹119,Priya Nair,Medicines,Credit (Khata),M. Fernandes
+INV-1098,17 Jul 2024,Cough Syrup 100ml,1,₹119,Walk-in,Medicines,Cash,M. Fernandes
+INV-1099,17 Jul 2024,Face Masks (Pack of 50),1,₹349,Walk-in,Hygiene,Credit (Khata),M. Fernandes
+INV-1100,17 Jul 2024,Paracetamol 500mg (10 tabs),4,₹29,Anil Gupta,Medicines,Credit (Khata),Dr. S. Kale
+INV-1101,17 Jul 2024,Glucometer Strips (50),1,"₹1,134",Farah Khan,Devices,Cash,M. Fernandes
+INV-1102,17 Jul 2024,Glucometer Strips (50),1,"₹1,141",Imran Shaikh,Devices,UPI,Dr. S. Kale
+INV-1103,17 Jul 2024,"Baby Diapers (M, 40)",1,₹867,Kavya Reddy,Baby Care,Cash,M. Fernandes
+INV-1104,17 Jul 2024,Paracetamol 500mg (10 tabs),2,₹30,Walk-in,Medicines,Cash,M. Fernandes
+INV-1105,18 Jul 2024,Vitamin C Tablets,1,₹249,Walk-in,Supplements,Card,Dr. S. Kale
+INV-1106,18 Jul 2024,Protein Powder 1kg,1,"₹1,398",Pooja Desai,Supplements,UPI,Dr. S. Kale
+INV-1107,18 Jul 2024,Glucometer Strips (50),1,"₹1,123",Rahul Verma,Devices,UPI,M. Fernandes
+INV-1108,19 Jul 2024,Cough Syrup 100ml,2,₹120,Walk-in,Medicines,Cash,M. Fernandes
+INV-1109,19 Jul 2024,Hand Sanitizer 500ml,3,₹220,Priya Nair,Hygiene,Cash,M. Fernandes
+INV-1110,19 Jul 2024,Antiseptic Liquid 250ml,1,₹151,Walk-in,First Aid,Cash,M. Fernandes
+INV-1111,19 Jul 2024,Vitamin C Tablets,2,₹251,Asha Patil,Supplements,UPI,M. Fernandes
+INV-1112,19 Jul 2024,Protein Powder 1kg,1,"₹1,442",Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1113,20 Jul 2024,Face Masks (Pack of 50),1,₹343,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1114,20 Jul 2024,Protein Powder 1kg,1,"₹1,470",Vikram Joshi,Supplements,Cash,Dr. S. Kale
+INV-1115,20 Jul 2024,Bandage Roll,3,₹40,Arjun Singh,First Aid,UPI,M. Fernandes
+INV-1116,20 Jul 2024,Vitamin C Tablets,1,₹243,Farah Khan,Supplements,Cash,M. Fernandes
+INV-1117,20 Jul 2024,Vitamin C Tablets,1,₹251,Neha Kulkarni,Supplements,Cash,M. Fernandes
+INV-1118,20 Jul 2024,Vitamin C Tablets,1,₹252,,Supplements,UPI,Dr. S. Kale
+INV-1119,21 Jul 2024,Protein Powder 1kg,1,"₹1,407",Walk-in,Supplements,Cash,M. Fernandes
+INV-1120,21 Jul 2024,Paracetamol 500mg (10 tabs),2,₹29,Priya Nair,Medicines,Cash,M. Fernandes
+INV-1121,21 Jul 2024,Face Masks (Pack of 50),3,₹344,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1122,21 Jul 2024,Vitamin C Tablets,1,₹231,Arjun Singh,Supplements,Cash,M. Fernandes
+INV-1123,21 Jul 2024,Vitamin C Tablets,1,₹236,Walk-in,Supplements,Cash,M. Fernandes
+INV-1124,21 Jul 2024,Glucometer Strips (50),2,"₹1,056",Pooja Desai,Devices,UPI,Dr. S. Kale
+INV-1125,21 Jul 2024,Glucometer Strips (50),2,"₹1,047",Rahul Verma,Devices,Card,Dr. S. Kale
+INV-1126,21 Jul 2024,Paracetamol 500mg (10 tabs),5,₹29,Walk-in,Medicines,Credit (Khata),M. Fernandes
+INV-1127,22 Jul 2024,Glucometer Strips (50),1,"₹1,123",Walk-in,Devices,UPI,M. Fernandes
+INV-1128,22 Jul 2024,Antiseptic Liquid 250ml,1,₹142,Anil Gupta,First Aid,UPI,M. Fernandes
+INV-1129,22 Jul 2024,Cough Syrup 100ml,1,₹121,Walk-in,Medicines,UPI,M. Fernandes
+INV-1130,22 Jul 2024,Paracetamol 500mg (10 tabs),5,₹29,Walk-in,Medicines,Card,Dr. S. Kale
+INV-1131,22 Jul 2024,Antiseptic Liquid 250ml,2,₹150,Suresh Iyer,First Aid,Cash,Dr. S. Kale
+INV-1132,23 Jul 2024,"Baby Diapers (M, 40)",1,₹859,Imran Shaikh,Baby Care,Cash,Dr. S. Kale
+INV-1133,23 Jul 2024,Glucometer Strips (50),1,"₹1,078",Imran Shaikh,Devices,UPI,M. Fernandes
+INV-1134,23 Jul 2024,Cough Syrup 100ml,5,₹118,Priya Nair,Medicines,UPI,Dr. S. Kale
+INV-1135,23 Jul 2024,"Baby Diapers (M, 40)",2,₹927,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1136,24 Jul 2024,Protein Powder 1kg,1,"₹1,475",Walk-in,Supplements,Credit (Khata),M. Fernandes
+INV-1137,24 Jul 2024,Cough Syrup 100ml,3,₹119,Sneha Pawar,Medicines,Card,Dr. S. Kale
+INV-1138,25 Jul 2024,"Baby Diapers (M, 40)",1,₹926,Sneha Pawar,Baby Care,Cash,M. Fernandes
+INV-1139,25 Jul 2024,Bandage Roll,1,₹39,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1140,25 Jul 2024,Hand Sanitizer 500ml,1,₹213,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1141,25 Jul 2024,Bandage Roll,3,₹42,Asha Patil,First Aid,UPI,M. Fernandes
+INV-1142,26 Jul 2024,Face Masks (Pack of 50),1,₹366,Priya Nair,Hygiene,Cash,Dr. S. Kale
+INV-1143,26 Jul 2024,Protein Powder 1kg,1,"₹1,446",,Supplements,UPI,Dr. S. Kale
+INV-1144,26 Jul 2024,Protein Powder 1kg,1,"₹1,495",Imran Shaikh,Supplements,UPI,M. Fernandes
+INV-1145,26 Jul 2024,Hand Sanitizer 500ml,3,₹208,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1146,26 Jul 2024,Cough Syrup 100ml,3,₹121,Rohan Mehta,Medicines,UPI,M. Fernandes
+INV-1147,27 Jul 2024,Bandage Roll,5,₹42,Sneha Pawar,First Aid,UPI,Dr. S. Kale
+INV-1148,27 Jul 2024,Paracetamol 500mg (10 tabs),2,₹29,Imran Shaikh,Medicines,Cash,Dr. S. Kale
+INV-1149,27 Jul 2024,Antiseptic Liquid 250ml,2,₹146,Suresh Iyer,First Aid,Cash,M. Fernandes
+INV-1150,27 Jul 2024,Protein Powder 1kg,1,"₹1,504",Farah Khan,Supplements,Cash,M. Fernandes
+INV-1151,27 Jul 2024,Vitamin C Tablets,1,₹249,Vikram Joshi,Supplements,Cash,Dr. S. Kale
+INV-1152,27 Jul 2024,Cough Syrup 100ml,2,₹115,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1153,27 Jul 2024,Glucometer Strips (50),1,"₹1,110",Farah Khan,Devices,Credit (Khata),Dr. S. Kale
+INV-1154,27 Jul 2024,Hand Sanitizer 500ml,1,₹218,Walk-in,Hygiene,Card,M. Fernandes
+INV-1155,27 Jul 2024,Glucometer Strips (50),1,"₹1,124",Vikram Joshi,Devices,Cash,Dr. S. Kale
+INV-1156,28 Jul 2024,Vitamin C Tablets,1,₹248,Walk-in,Supplements,UPI,M. Fernandes
+INV-1157,28 Jul 2024,Bandage Roll,2,₹40,Farah Khan,First Aid,Card,M. Fernandes
+INV-1158,28 Jul 2024,Face Masks (Pack of 50),1,₹348,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1159,28 Jul 2024,Protein Powder 1kg,1,"₹1,437",Priya Nair,Supplements,UPI,M. Fernandes
+INV-1160,28 Jul 2024,Antiseptic Liquid 250ml,1,₹150,Walk-in,First Aid,Credit (Khata),Dr. S. Kale
+INV-1161,29 Jul 2024,Face Masks (Pack of 50),1,₹360,Rohan Mehta,Hygiene,Cash,Dr. S. Kale
+INV-1162,29 Jul 2024,Bandage Roll,2,₹42,Arjun Singh,First Aid,Cash,Dr. S. Kale
+INV-1163,29 Jul 2024,Hand Sanitizer 500ml,1,₹213,Rohan Mehta,Hygiene,Card,M. Fernandes
+INV-1164,29 Jul 2024,Antiseptic Liquid 250ml,1,₹145,Vikram Joshi,First Aid,Credit (Khata),Dr. S. Kale
+INV-1165,29 Jul 2024,Bandage Roll,3,₹40,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1166,30 Jul 2024,Bandage Roll,5,₹38,Walk-in,First Aid,Credit (Khata),Dr. S. Kale
+INV-1167,30 Jul 2024,Protein Powder 1kg,1,"₹1,479",Farah Khan,Supplements,Card,M. Fernandes
+INV-1168,31 Jul 2024,Bandage Roll,5,₹42,Vikram Joshi,First Aid,UPI,M. Fernandes
+INV-1169,31 Jul 2024,Antiseptic Liquid 250ml,1,₹151,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1170,31 Jul 2024,Paracetamol 500mg (10 tabs),4,₹29,Rohan Mehta,Medicines,Cash,Dr. S. Kale
+INV-1171,31 Jul 2024,Cough Syrup 100ml,3,₹112,Rohan Mehta,Medicines,Card,M. Fernandes
+INV-1172,31 Jul 2024,Cough Syrup 100ml,1,₹120,Farah Khan,Medicines,UPI,Dr. S. Kale
+INV-1173,31 Jul 2024,Protein Powder 1kg,3,"₹1,388",Imran Shaikh,Supplements,UPI,M. Fernandes
+INV-1174,01 Aug 2024,Bandage Roll,5,₹41,Asha Patil,First Aid,UPI,Dr. S. Kale
+INV-1175,01 Aug 2024,Glucometer Strips (50),1,"₹1,072",Walk-in,Devices,Cash,Dr. S. Kale
+INV-1176,02 Aug 2024,Hand Sanitizer 500ml,2,₹220,Vikram Joshi,Hygiene,UPI,M. Fernandes
+INV-1177,02 Aug 2024,Cough Syrup 100ml,3,₹115,Kavya Reddy,Medicines,UPI,M. Fernandes
+INV-1178,02 Aug 2024,Vitamin C Tablets,1,₹247,Walk-in,Supplements,UPI,M. Fernandes
+INV-1179,02 Aug 2024,Vitamin C Tablets,1,₹244,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1180,02 Aug 2024,"Baby Diapers (M, 40)",1,₹919,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1181,02 Aug 2024,Protein Powder 1kg,1,"₹1,456",Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1182,02 Aug 2024,Bandage Roll,2,₹39,Suresh Iyer,First Aid,UPI,M. Fernandes
+INV-1183,02 Aug 2024,Protein Powder 1kg,1,"₹1,478",Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1184,03 Aug 2024,"Baby Diapers (M, 40)",1,₹889,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1185,03 Aug 2024,Glucometer Strips (50),1,"₹1,057",Sneha Pawar,Devices,UPI,M. Fernandes
+INV-1186,03 Aug 2024,Cough Syrup 100ml,1,₹113,Rohan Mehta,Medicines,Cash,Dr. S. Kale
+INV-1187,03 Aug 2024,Vitamin C Tablets,1,₹245,Walk-in,Supplements,Credit (Khata),Dr. S. Kale
+INV-1188,03 Aug 2024,Protein Powder 1kg,1,"₹1,462",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1189,03 Aug 2024,Hand Sanitizer 500ml,1,₹206,Meera Das,Hygiene,Card,Dr. S. Kale
+INV-1190,04 Aug 2024,Bandage Roll,4,₹41,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1191,04 Aug 2024,Vitamin C Tablets,1,₹230,Walk-in,Supplements,UPI,M. Fernandes
+INV-1192,04 Aug 2024,Vitamin C Tablets,4,₹232,,Supplements,UPI,M. Fernandes
+INV-1193,04 Aug 2024,Cough Syrup 100ml,3,₹115,Farah Khan,Medicines,Cash,Dr. S. Kale
+INV-1194,04 Aug 2024,Protein Powder 1kg,1,"₹1,449",Vikram Joshi,Supplements,UPI,Dr. S. Kale
+INV-1195,04 Aug 2024,Hand Sanitizer 500ml,3,₹210,Meera Das,Hygiene,Cash,Dr. S. Kale
+INV-1196,04 Aug 2024,Protein Powder 1kg,1,"₹1,487",Neha Kulkarni,Supplements,UPI,M. Fernandes
+INV-1197,04 Aug 2024,Glucometer Strips (50),1,"₹1,101",,Devices,Cash,Dr. S. Kale
+INV-1198,04 Aug 2024,Protein Powder 1kg,1,"₹1,521",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1199,04 Aug 2024,Bandage Roll,4,₹39,Rahul Verma,First Aid,Cash,M. Fernandes
+INV-1200,04 Aug 2024,Cough Syrup 100ml,2,₹115,Kavya Reddy,Medicines,UPI,M. Fernandes
+INV-1201,05 Aug 2024,Bandage Roll,2,₹41,Rahul Verma,First Aid,UPI,Dr. S. Kale
+INV-1202,05 Aug 2024,Paracetamol 500mg (10 tabs),5,₹31,Walk-in,Medicines,UPI,M. Fernandes
+INV-1203,05 Aug 2024,Hand Sanitizer 500ml,1,₹202,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1204,06 Aug 2024,Vitamin C Tablets,1,₹235,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1205,06 Aug 2024,Face Masks (Pack of 50),1,₹339,Kavya Reddy,Hygiene,Cash,M. Fernandes
+INV-1206,06 Aug 2024,Vitamin C Tablets,3,₹235,Walk-in,Supplements,Credit (Khata),M. Fernandes
+INV-1207,06 Aug 2024,Protein Powder 1kg,1,"₹1,429",Suresh Iyer,Supplements,UPI,Dr. S. Kale
+INV-1208,06 Aug 2024,Antiseptic Liquid 250ml,1,₹141,Anil Gupta,First Aid,Cash,Dr. S. Kale
+INV-1209,06 Aug 2024,"Baby Diapers (M, 40)",2,₹887,Meera Das,Baby Care,UPI,M. Fernandes
+INV-1210,06 Aug 2024,"Baby Diapers (M, 40)",1,₹890,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1211,06 Aug 2024,Face Masks (Pack of 50),1,₹366,Asha Patil,Hygiene,UPI,Dr. S. Kale
+INV-1212,07 Aug 2024,Glucometer Strips (50),1,"₹1,067",Rohan Mehta,Devices,Cash,Dr. S. Kale
+INV-1213,07 Aug 2024,Protein Powder 1kg,1,"₹1,392",Walk-in,Supplements,Card,Dr. S. Kale
+INV-1214,07 Aug 2024,Face Masks (Pack of 50),1,₹351,Anil Gupta,Hygiene,Card,Dr. S. Kale
+INV-1215,08 Aug 2024,Cough Syrup 100ml,3,₹119,Anil Gupta,Medicines,UPI,M. Fernandes
+INV-1216,08 Aug 2024,Antiseptic Liquid 250ml,1,₹145,Priya Nair,First Aid,UPI,Dr. S. Kale
+INV-1217,09 Aug 2024,Face Masks (Pack of 50),4,₹346,Rahul Verma,Hygiene,Cash,Dr. S. Kale
+INV-1218,09 Aug 2024,Antiseptic Liquid 250ml,1,₹139,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1219,09 Aug 2024,Face Masks (Pack of 50),1,₹341,Neha Kulkarni,Hygiene,Card,Dr. S. Kale
+INV-1220,09 Aug 2024,Antiseptic Liquid 250ml,1,₹141,Walk-in,First Aid,UPI,M. Fernandes
+INV-1221,10 Aug 2024,Glucometer Strips (50),1,"₹1,087",Walk-in,Devices,Cash,M. Fernandes
+INV-1222,10 Aug 2024,Protein Powder 1kg,1,"₹1,406",Walk-in,Supplements,UPI,M. Fernandes
+INV-1223,10 Aug 2024,Hand Sanitizer 500ml,6,₹214,Asha Patil,Hygiene,Cash,M. Fernandes
+INV-1224,10 Aug 2024,Vitamin C Tablets,1,₹238,Neha Kulkarni,Supplements,UPI,Dr. S. Kale
+INV-1225,10 Aug 2024,Hand Sanitizer 500ml,1,₹213,Farah Khan,Hygiene,Card,M. Fernandes
+INV-1226,11 Aug 2024,Paracetamol 500mg (10 tabs),7,₹31,Kavya Reddy,Medicines,Cash,M. Fernandes
+INV-1227,11 Aug 2024,Protein Powder 1kg,1,"₹1,413",Walk-in,Supplements,Cash,M. Fernandes
+INV-1228,11 Aug 2024,Protein Powder 1kg,1,"₹1,383",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1229,11 Aug 2024,Glucometer Strips (50),1,"₹1,104",Walk-in,Devices,UPI,Dr. S. Kale
+INV-1230,11 Aug 2024,Paracetamol 500mg (10 tabs),5,₹30,Walk-in,Medicines,UPI,M. Fernandes
+INV-1231,12 Aug 2024,Paracetamol 500mg (10 tabs),4,₹29,Rohan Mehta,Medicines,Cash,M. Fernandes
+INV-1232,12 Aug 2024,Bandage Roll,1,₹40,Walk-in,First Aid,Cash,M. Fernandes
+INV-1233,13 Aug 2024,Paracetamol 500mg (10 tabs),3,₹30,Neha Kulkarni,Medicines,UPI,Dr. S. Kale
+INV-1234,13 Aug 2024,Glucometer Strips (50),1,"₹1,099",Walk-in,Devices,UPI,Dr. S. Kale
+INV-1235,13 Aug 2024,"Baby Diapers (M, 40)",1,₹878,Walk-in,Baby Care,Cash,Dr. S. Kale
+INV-1236,13 Aug 2024,Glucometer Strips (50),1,"₹1,068",Suresh Iyer,Devices,Cash,M. Fernandes
+INV-1237,13 Aug 2024,Vitamin C Tablets,1,₹244,Walk-in,Supplements,Credit (Khata),Dr. S. Kale
+INV-1238,14 Aug 2024,Antiseptic Liquid 250ml,1,₹147,Rahul Verma,First Aid,Cash,M. Fernandes
+INV-1239,14 Aug 2024,Vitamin C Tablets,1,₹230,Rahul Verma,Supplements,Card,M. Fernandes
+INV-1240,14 Aug 2024,Cough Syrup 100ml,5,₹110,Farah Khan,Medicines,Cash,Dr. S. Kale
+INV-1241,14 Aug 2024,Vitamin C Tablets,1,₹236,Rahul Verma,Supplements,Cash,M. Fernandes
+INV-1242,14 Aug 2024,Paracetamol 500mg (10 tabs),4,₹31,Walk-in,Medicines,Cash,M. Fernandes
+INV-1243,15 Aug 2024,Vitamin C Tablets,1,₹242,Anil Gupta,Supplements,Cash,Dr. S. Kale
+INV-1244,15 Aug 2024,Bandage Roll,2,₹39,Walk-in,First Aid,Cash,M. Fernandes
+INV-1245,15 Aug 2024,Glucometer Strips (50),1,"₹1,077",Asha Patil,Devices,Card,M. Fernandes
+INV-1246,15 Aug 2024,Paracetamol 500mg (10 tabs),6,₹30,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1247,15 Aug 2024,Protein Powder 1kg,2,"₹1,478",,Supplements,UPI,Dr. S. Kale
+INV-1248,15 Aug 2024,Vitamin C Tablets,1,₹251,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1249,15 Aug 2024,Antiseptic Liquid 250ml,1,₹149,Rahul Verma,First Aid,Cash,Dr. S. Kale
+INV-1250,16 Aug 2024,Glucometer Strips (50),1,"₹1,131",Meera Das,Devices,Credit (Khata),Dr. S. Kale
+INV-1251,16 Aug 2024,Protein Powder 1kg,1,"₹1,498",Walk-in,Supplements,Card,M. Fernandes
+INV-1252,16 Aug 2024,Glucometer Strips (50),1,"₹1,096",Pooja Desai,Devices,UPI,M. Fernandes
+INV-1253,16 Aug 2024,Vitamin C Tablets,1,₹250,Vikram Joshi,Supplements,UPI,Dr. S. Kale
+INV-1254,16 Aug 2024,Glucometer Strips (50),1,"₹1,103",Walk-in,Devices,UPI,M. Fernandes
+INV-1255,16 Aug 2024,Antiseptic Liquid 250ml,2,₹151,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1256,16 Aug 2024,Cough Syrup 100ml,4,₹110,Rahul Verma,Medicines,UPI,M. Fernandes
+INV-1257,16 Aug 2024,Hand Sanitizer 500ml,3,₹208,Sneha Pawar,Hygiene,Cash,Dr. S. Kale
+INV-1258,17 Aug 2024,Paracetamol 500mg (10 tabs),5,₹31,Pooja Desai,Medicines,UPI,Dr. S. Kale
+INV-1259,17 Aug 2024,Paracetamol 500mg (10 tabs),3,₹31,Arjun Singh,Medicines,Card,Dr. S. Kale
+INV-1260,17 Aug 2024,"Baby Diapers (M, 40)",1,₹901,Walk-in,Baby Care,,M. Fernandes
+INV-1261,17 Aug 2024,Glucometer Strips (50),1,"₹1,108",Kavya Reddy,Devices,UPI,Dr. S. Kale
+INV-1262,17 Aug 2024,Bandage Roll,3,₹41,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1263,17 Aug 2024,Glucometer Strips (50),2,"₹1,077",Walk-in,Devices,UPI,M. Fernandes
+INV-1264,18 Aug 2024,Antiseptic Liquid 250ml,1,₹149,Walk-in,First Aid,UPI,M. Fernandes
+INV-1265,18 Aug 2024,Protein Powder 1kg,1,"₹1,402",Sneha Pawar,Supplements,UPI,M. Fernandes
+INV-1266,18 Aug 2024,Protein Powder 1kg,1,"₹1,399",Walk-in,Supplements,UPI,M. Fernandes
+INV-1267,18 Aug 2024,Glucometer Strips (50),1,"₹1,133",Walk-in,Devices,Card,M. Fernandes
+INV-1268,18 Aug 2024,Antiseptic Liquid 250ml,1,₹144,Anil Gupta,First Aid,UPI,Dr. S. Kale
+INV-1269,18 Aug 2024,Vitamin C Tablets,1,₹237,Walk-in,Supplements,Cash,M. Fernandes
+INV-1270,18 Aug 2024,Hand Sanitizer 500ml,6,₹216,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1271,18 Aug 2024,Protein Powder 1kg,1,"₹1,492",Pooja Desai,Supplements,Cash,Dr. S. Kale
+INV-1272,18 Aug 2024,Antiseptic Liquid 250ml,1,₹141,Anil Gupta,First Aid,Cash,Dr. S. Kale
+INV-1273,19 Aug 2024,Antiseptic Liquid 250ml,1,₹141,Arjun Singh,First Aid,Card,Dr. S. Kale
+INV-1274,19 Aug 2024,Cough Syrup 100ml,1,₹112,Sneha Pawar,Medicines,Credit (Khata),Dr. S. Kale
+INV-1275,19 Aug 2024,Hand Sanitizer 500ml,3,₹207,Neha Kulkarni,Hygiene,Cash,M. Fernandes
+INV-1276,20 Aug 2024,Vitamin C Tablets,2,₹248,Walk-in,Supplements,UPI,M. Fernandes
+INV-1277,20 Aug 2024,Paracetamol 500mg (10 tabs),2,₹29,Walk-in,Medicines,UPI,M. Fernandes
+INV-1278,20 Aug 2024,Vitamin C Tablets,1,₹228,Anil Gupta,Supplements,Cash,M. Fernandes
+INV-1279,20 Aug 2024,"Baby Diapers (M, 40)",1,₹873,Rohan Mehta,Baby Care,UPI,M. Fernandes
+INV-1280,20 Aug 2024,Glucometer Strips (50),1,"₹1,137",Walk-in,Devices,UPI,M. Fernandes
+INV-1281,21 Aug 2024,Vitamin C Tablets,1,₹247,Meera Das,Supplements,UPI,M. Fernandes
+INV-1282,21 Aug 2024,Paracetamol 500mg (10 tabs),3,₹31,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1283,21 Aug 2024,Face Masks (Pack of 50),1,₹339,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1284,22 Aug 2024,Face Masks (Pack of 50),1,₹348,Arjun Singh,Hygiene,Cash,Dr. S. Kale
+INV-1285,22 Aug 2024,Antiseptic Liquid 250ml,1,₹143,Kavya Reddy,First Aid,Cash,M. Fernandes
+INV-1286,22 Aug 2024,Face Masks (Pack of 50),2,₹364,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1287,22 Aug 2024,Cough Syrup 100ml,3,₹119,Neha Kulkarni,Medicines,Cash,M. Fernandes
+INV-1288,22 Aug 2024,Hand Sanitizer 500ml,1,₹217,Arjun Singh,Hygiene,Cash,M. Fernandes
+INV-1289,23 Aug 2024,Glucometer Strips (50),1,"₹1,052",Pooja Desai,Devices,Cash,M. Fernandes
+INV-1290,23 Aug 2024,Antiseptic Liquid 250ml,2,₹146,Walk-in,First Aid,UPI,M. Fernandes
+INV-1291,23 Aug 2024,Vitamin C Tablets,1,₹244,Walk-in,Supplements,Cash,M. Fernandes
+INV-1292,23 Aug 2024,Paracetamol 500mg (10 tabs),1,₹31,Imran Shaikh,Medicines,UPI,M. Fernandes
+INV-1293,23 Aug 2024,Glucometer Strips (50),1,"₹1,096",Walk-in,Devices,Card,M. Fernandes
+INV-1294,23 Aug 2024,Face Masks (Pack of 50),1,₹338,Vikram Joshi,Hygiene,UPI,M. Fernandes
+INV-1295,24 Aug 2024,"Baby Diapers (M, 40)",3,₹930,Asha Patil,Baby Care,UPI,M. Fernandes
+INV-1296,24 Aug 2024,Bandage Roll,5,₹42,Walk-in,First Aid,Cash,M. Fernandes
+INV-1297,24 Aug 2024,Paracetamol 500mg (10 tabs),6,₹30,Walk-in,Medicines,UPI,M. Fernandes
+INV-1298,24 Aug 2024,Paracetamol 500mg (10 tabs),4,₹31,Meera Das,Medicines,Credit (Khata),Dr. S. Kale
+INV-1299,24 Aug 2024,Face Masks (Pack of 50),1,₹363,Sneha Pawar,Hygiene,UPI,Dr. S. Kale
+INV-1300,24 Aug 2024,Glucometer Strips (50),2,"₹1,085",Walk-in,Devices,Card,M. Fernandes
+INV-1301,24 Aug 2024,Paracetamol 500mg (10 tabs),3,₹30,Walk-in,Medicines,Cash,M. Fernandes
+INV-1302,25 Aug 2024,Vitamin C Tablets,1,₹229,Walk-in,Supplements,Card,Dr. S. Kale
+INV-1303,25 Aug 2024,Paracetamol 500mg (10 tabs),4,₹30,Pooja Desai,Medicines,Credit (Khata),Dr. S. Kale
+INV-1304,25 Aug 2024,Antiseptic Liquid 250ml,1,₹151,Anil Gupta,First Aid,UPI,M. Fernandes
+INV-1305,26 Aug 2024,Hand Sanitizer 500ml,1,₹205,Walk-in,Hygiene,Credit (Khata),Dr. S. Kale
+INV-1306,26 Aug 2024,Paracetamol 500mg (10 tabs),6,₹31,Priya Nair,Medicines,Credit (Khata),Dr. S. Kale
+INV-1307,26 Aug 2024,"Baby Diapers (M, 40)",,₹939,Anil Gupta,Baby Care,UPI,M. Fernandes
+INV-1308,26 Aug 2024,Antiseptic Liquid 250ml,1,₹152,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1309,26 Aug 2024,Hand Sanitizer 500ml,2,₹208,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1310,27 Aug 2024,Antiseptic Liquid 250ml,3,₹139,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1311,27 Aug 2024,Antiseptic Liquid 250ml,1,₹138,Suresh Iyer,First Aid,UPI,M. Fernandes
+INV-1312,27 Aug 2024,Paracetamol 500mg (10 tabs),4,₹29,,Medicines,UPI,M. Fernandes
+INV-1313,27 Aug 2024,"Baby Diapers (M, 40)",2,₹931,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1314,27 Aug 2024,Bandage Roll,2,₹41,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1315,27 Aug 2024,Face Masks (Pack of 50),1,₹340,Kavya Reddy,Hygiene,Cash,M. Fernandes
+INV-1316,28 Aug 2024,Glucometer Strips (50),3,"₹1,054",Vikram Joshi,Devices,Cash,Dr. S. Kale
+INV-1317,28 Aug 2024,Bandage Roll,3,₹41,Walk-in,First Aid,UPI,M. Fernandes
+INV-1318,28 Aug 2024,Cough Syrup 100ml,5,₹117,Meera Das,Medicines,UPI,Dr. S. Kale
+INV-1319,28 Aug 2024,"Baby Diapers (M, 40)",1,₹918,Walk-in,Baby Care,Cash,Dr. S. Kale
+INV-1320,28 Aug 2024,"Baby Diapers (M, 40)",3,₹913,Sneha Pawar,Baby Care,Card,M. Fernandes
+INV-1321,29 Aug 2024,Glucometer Strips (50),1,"₹1,141",Walk-in,Devices,Cash,Dr. S. Kale
+INV-1322,29 Aug 2024,Cough Syrup 100ml,2,₹120,Vikram Joshi,Medicines,UPI,M. Fernandes
+INV-1323,30 Aug 2024,Cough Syrup 100ml,2,₹111,Neha Kulkarni,Medicines,Cash,Dr. S. Kale
+INV-1324,30 Aug 2024,Vitamin C Tablets,4,₹237,Pooja Desai,Supplements,Credit (Khata),M. Fernandes
+INV-1325,30 Aug 2024,Vitamin C Tablets,3,₹244,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1326,30 Aug 2024,Hand Sanitizer 500ml,1,₹200,Anil Gupta,Hygiene,UPI,M. Fernandes
+INV-1327,31 Aug 2024,Glucometer Strips (50),1,"₹1,141",Sneha Pawar,Devices,UPI,Dr. S. Kale
+INV-1328,31 Aug 2024,Antiseptic Liquid 250ml,1,₹141,Rohan Mehta,First Aid,Card,M. Fernandes
+INV-1329,31 Aug 2024,Face Masks (Pack of 50),1,₹348,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1330,31 Aug 2024,Vitamin C Tablets,1,₹234,Arjun Singh,Supplements,UPI,Dr. S. Kale
+INV-1331,31 Aug 2024,Paracetamol 500mg (10 tabs),4,₹30,Walk-in,Medicines,UPI,M. Fernandes
+INV-1332,31 Aug 2024,Face Masks (Pack of 50),2,₹362,Kavya Reddy,Hygiene,UPI,M. Fernandes
+INV-1333,31 Aug 2024,Cough Syrup 100ml,4,₹119,Walk-in,Medicines,UPI,M. Fernandes
+INV-1334,31 Aug 2024,"Baby Diapers (M, 40)",1,₹937,Sneha Pawar,Baby Care,Card,M. Fernandes
+INV-1335,31 Aug 2024,Protein Powder 1kg,1,"₹1,488",Walk-in,Supplements,Card,M. Fernandes
+INV-1336,01 Sep 2024,Cough Syrup 100ml,3,₹116,Suresh Iyer,Medicines,Card,Dr. S. Kale
+INV-1337,01 Sep 2024,Paracetamol 500mg (10 tabs),2,₹31,Kavya Reddy,Medicines,Credit (Khata),Dr. S. Kale
+INV-1338,01 Sep 2024,"Baby Diapers (M, 40)",3,₹886,Walk-in,Baby Care,Cash,Dr. S. Kale
+INV-1339,01 Sep 2024,Face Masks (Pack of 50),1,₹346,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1340,01 Sep 2024,"Baby Diapers (M, 40)",2,₹909,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1341,01 Sep 2024,Glucometer Strips (50),1,"₹1,046",Meera Das,Devices,Credit (Khata),Dr. S. Kale
+INV-1342,02 Sep 2024,Antiseptic Liquid 250ml,1,₹148,Walk-in,First Aid,UPI,M. Fernandes
+INV-1343,02 Sep 2024,Protein Powder 1kg,2,"₹1,394",Pooja Desai,Supplements,UPI,Dr. S. Kale
+INV-1344,02 Sep 2024,Bandage Roll,2,₹42,Walk-in,First Aid,UPI,M. Fernandes
+INV-1345,02 Sep 2024,Cough Syrup 100ml,2,₹117,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1346,02 Sep 2024,Vitamin C Tablets,1,₹233,Walk-in,Supplements,Cash,M. Fernandes
+INV-1347,02 Sep 2024,Antiseptic Liquid 250ml,1,₹145,Walk-in,First Aid,UPI,M. Fernandes
+INV-1348,02 Sep 2024,Antiseptic Liquid 250ml,3,₹140,Walk-in,First Aid,Cash,M. Fernandes
+INV-1349,03 Sep 2024,Vitamin C Tablets,2,₹232,Anil Gupta,Supplements,Card,Dr. S. Kale
+INV-1350,03 Sep 2024,Glucometer Strips (50),3,"₹1,112",Walk-in,Devices,UPI,Dr. S. Kale
+INV-1351,03 Sep 2024,Face Masks (Pack of 50),3,₹361,Asha Patil,Hygiene,Card,Dr. S. Kale
+INV-1352,03 Sep 2024,Glucometer Strips (50),2,"₹1,057",Walk-in,Devices,UPI,Dr. S. Kale
+INV-1353,03 Sep 2024,Cough Syrup 100ml,2,₹110,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1354,04 Sep 2024,"Baby Diapers (M, 40)",1,₹896,Neha Kulkarni,Baby Care,Cash,M. Fernandes
+INV-1355,04 Sep 2024,Cough Syrup 100ml,4,₹120,Walk-in,Medicines,UPI,M. Fernandes
+INV-1356,04 Sep 2024,Vitamin C Tablets,1,₹240,Kavya Reddy,Supplements,Card,Dr. S. Kale
+INV-1357,04 Sep 2024,Face Masks (Pack of 50),1,₹338,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1358,04 Sep 2024,Glucometer Strips (50),1,"₹1,116",Suresh Iyer,Devices,Cash,Dr. S. Kale
+INV-1359,04 Sep 2024,Protein Powder 1kg,1,"₹1,515",Pooja Desai,Supplements,UPI,Dr. S. Kale
+INV-1360,04 Sep 2024,Vitamin C Tablets,1,₹233,Rohan Mehta,Supplements,UPI,Dr. S. Kale
+INV-1361,05 Sep 2024,Cough Syrup 100ml,1,₹118,Walk-in,Medicines,UPI,M. Fernandes
+INV-1362,05 Sep 2024,Glucometer Strips (50),1,"₹1,086",Priya Nair,Devices,Card,M. Fernandes
+INV-1363,05 Sep 2024,Antiseptic Liquid 250ml,1,₹138,Walk-in,First Aid,Card,M. Fernandes
+INV-1364,06 Sep 2024,Protein Powder 1kg,1,"₹1,380",Suresh Iyer,Supplements,UPI,M. Fernandes
+INV-1365,06 Sep 2024,Hand Sanitizer 500ml,4,₹211,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1366,06 Sep 2024,Antiseptic Liquid 250ml,2,₹146,Pooja Desai,First Aid,UPI,Dr. S. Kale
+INV-1367,06 Sep 2024,Bandage Roll,1,₹39,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1368,07 Sep 2024,Glucometer Strips (50),1,"₹1,068",Farah Khan,Devices,Cash,M. Fernandes
+INV-1369,07 Sep 2024,Protein Powder 1kg,1,"₹1,440",Imran Shaikh,Supplements,Card,Dr. S. Kale
+INV-1370,07 Sep 2024,"Baby Diapers (M, 40)",1,₹926,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1371,07 Sep 2024,Cough Syrup 100ml,6,₹110,Anil Gupta,Medicines,UPI,M. Fernandes
+INV-1372,07 Sep 2024,"Baby Diapers (M, 40)",1,₹925,Walk-in,Baby Care,Credit (Khata),M. Fernandes
+INV-1373,07 Sep 2024,Face Masks (Pack of 50),2,₹362,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1374,07 Sep 2024,Protein Powder 1kg,1,"₹1,408",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1375,08 Sep 2024,Protein Powder 1kg,1,"₹1,476",Rahul Verma,Supplements,Cash,Dr. S. Kale
+INV-1376,08 Sep 2024,Cough Syrup 100ml,2,₹119,Walk-in,Medicines,Cash,M. Fernandes
+INV-1377,08 Sep 2024,Cough Syrup 100ml,2,₹113,Walk-in,Medicines,UPI,M. Fernandes
+INV-1378,08 Sep 2024,Bandage Roll,6,₹41,Priya Nair,First Aid,Cash,Dr. S. Kale
+INV-1379,09 Sep 2024,Paracetamol 500mg (10 tabs),2,₹29,Anil Gupta,Medicines,UPI,Dr. S. Kale
+INV-1380,09 Sep 2024,Antiseptic Liquid 250ml,1,₹138,Walk-in,First Aid,UPI,M. Fernandes
+INV-1381,09 Sep 2024,Protein Powder 1kg,4,"₹1,399",Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1382,09 Sep 2024,Bandage Roll,1,₹40,Kavya Reddy,First Aid,Cash,Dr. S. Kale
+INV-1383,09 Sep 2024,Protein Powder 1kg,1,"₹1,392",Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1384,09 Sep 2024,Hand Sanitizer 500ml,4,₹208,Walk-in,Hygiene,Card,M. Fernandes
+INV-1385,09 Sep 2024,"Baby Diapers (M, 40)",1,₹864,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1386,09 Sep 2024,Paracetamol 500mg (10 tabs),5,₹30,Meera Das,Medicines,UPI,Dr. S. Kale
+INV-1387,10 Sep 2024,Cough Syrup 100ml,3,₹112,Asha Patil,Medicines,UPI,Dr. S. Kale
+INV-1388,10 Sep 2024,Paracetamol 500mg (10 tabs),4,₹31,Walk-in,Medicines,Cash,M. Fernandes
+INV-1389,10 Sep 2024,Vitamin C Tablets,1,₹234,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1390,10 Sep 2024,Hand Sanitizer 500ml,2,₹200,Meera Das,Hygiene,Cash,Dr. S. Kale
+INV-1391,10 Sep 2024,Glucometer Strips (50),1,"₹1,083",Anil Gupta,,Cash,Dr. S. Kale
+INV-1392,10 Sep 2024,"Baby Diapers (M, 40)",1,₹932,Kavya Reddy,Baby Care,Cash,M. Fernandes
+INV-1393,10 Sep 2024,Glucometer Strips (50),1,"₹1,132",Sneha Pawar,Devices,Cash,M. Fernandes
+INV-1394,10 Sep 2024,Hand Sanitizer 500ml,4,₹209,Asha Patil,Hygiene,Credit (Khata),Dr. S. Kale
+INV-1395,10 Sep 2024,Paracetamol 500mg (10 tabs),3,₹31,Arjun Singh,Medicines,UPI,Dr. S. Kale
+INV-1396,10 Sep 2024,Hand Sanitizer 500ml,2,₹208,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1397,11 Sep 2024,Vitamin C Tablets,1,₹234,Suresh Iyer,Supplements,Cash,M. Fernandes
+INV-1398,11 Sep 2024,Protein Powder 1kg,2,"₹1,496",Anil Gupta,Supplements,Credit (Khata),Dr. S. Kale
+INV-1399,11 Sep 2024,Hand Sanitizer 500ml,3,₹200,Kavya Reddy,Hygiene,UPI,M. Fernandes
+INV-1400,11 Sep 2024,Vitamin C Tablets,1,₹229,Rahul Verma,Supplements,UPI,M. Fernandes
+INV-1401,11 Sep 2024,Glucometer Strips (50),2,"₹1,126",Walk-in,Devices,Credit (Khata),Dr. S. Kale
+INV-1402,11 Sep 2024,Cough Syrup 100ml,2,₹114,Suresh Iyer,Medicines,Card,Dr. S. Kale
+INV-1403,11 Sep 2024,Glucometer Strips (50),1,"₹1,124",Imran Shaikh,Devices,UPI,Dr. S. Kale
+INV-1404,11 Sep 2024,Antiseptic Liquid 250ml,1,₹150,Rohan Mehta,First Aid,Cash,M. Fernandes
+INV-1405,11 Sep 2024,Antiseptic Liquid 250ml,1,₹145,Asha Patil,First Aid,Cash,M. Fernandes
+INV-1406,12 Sep 2024,Antiseptic Liquid 250ml,1,₹141,Rahul Verma,First Aid,UPI,Dr. S. Kale
+INV-1407,12 Sep 2024,Hand Sanitizer 500ml,1,₹211,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1408,12 Sep 2024,Glucometer Strips (50),1,"₹1,046",Imran Shaikh,Devices,UPI,M. Fernandes
+INV-1409,12 Sep 2024,Vitamin C Tablets,1,₹248,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1410,13 Sep 2024,Antiseptic Liquid 250ml,1,₹143,Farah Khan,First Aid,Credit (Khata),Dr. S. Kale
+INV-1411,13 Sep 2024,Protein Powder 1kg,1,"₹1,422",Kavya Reddy,Supplements,Card,M. Fernandes
+INV-1412,13 Sep 2024,Cough Syrup 100ml,3,₹114,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1413,13 Sep 2024,Antiseptic Liquid 250ml,1,₹140,Arjun Singh,First Aid,UPI,M. Fernandes
+INV-1414,13 Sep 2024,Paracetamol 500mg (10 tabs),4,₹31,Walk-in,Medicines,Card,Dr. S. Kale
+INV-1415,13 Sep 2024,Paracetamol 500mg (10 tabs),1,₹31,Neha Kulkarni,Medicines,UPI,Dr. S. Kale
+INV-1416,13 Sep 2024,"Baby Diapers (M, 40)",2,₹930,Walk-in,Baby Care,Cash,Dr. S. Kale
+INV-1417,13 Sep 2024,Vitamin C Tablets,2,₹235,Walk-in,Supplements,Credit (Khata),M. Fernandes
+INV-1418,14 Sep 2024,Hand Sanitizer 500ml,3,₹213,Priya Nair,Hygiene,Cash,Dr. S. Kale
+INV-1419,14 Sep 2024,"Baby Diapers (M, 40)",1,₹898,Meera Das,Baby Care,UPI,Dr. S. Kale
+INV-1420,14 Sep 2024,Bandage Roll,5,₹41,Priya Nair,First Aid,Card,M. Fernandes
+INV-1421,14 Sep 2024,Antiseptic Liquid 250ml,1,₹147,Rohan Mehta,First Aid,Card,M. Fernandes
+INV-1422,14 Sep 2024,Protein Powder 1kg,1,"₹1,404",Anil Gupta,Supplements,Cash,M. Fernandes
+INV-1423,14 Sep 2024,Vitamin C Tablets,1,₹249,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1424,14 Sep 2024,"Baby Diapers (M, 40)",1,₹920,Anil Gupta,Baby Care,UPI,Dr. S. Kale
+INV-1425,15 Sep 2024,Paracetamol 500mg (10 tabs),4,₹30,Suresh Iyer,Medicines,UPI,M. Fernandes
+INV-1426,16 Sep 2024,Paracetamol 500mg (10 tabs),3,₹30,Rohan Mehta,Medicines,UPI,M. Fernandes
+INV-1427,16 Sep 2024,Antiseptic Liquid 250ml,1,₹144,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1428,16 Sep 2024,Paracetamol 500mg (10 tabs),4,₹31,Rahul Verma,Medicines,UPI,M. Fernandes
+INV-1429,16 Sep 2024,Face Masks (Pack of 50),1,₹342,Walk-in,Hygiene,Card,Dr. S. Kale
+INV-1430,16 Sep 2024,Vitamin C Tablets,1,₹236,Rohan Mehta,Supplements,Card,Dr. S. Kale
+INV-1431,16 Sep 2024,Paracetamol 500mg (10 tabs),4,₹29,Walk-in,Medicines,Credit (Khata),M. Fernandes
+INV-1432,16 Sep 2024,Antiseptic Liquid 250ml,1,₹141,Pooja Desai,First Aid,Card,M. Fernandes
+INV-1433,17 Sep 2024,Protein Powder 1kg,1,"₹1,386",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1434,17 Sep 2024,Cough Syrup 100ml,1,₹120,Rohan Mehta,Medicines,Cash,Dr. S. Kale
+INV-1435,17 Sep 2024,Paracetamol 500mg (10 tabs),7,₹30,Kavya Reddy,Medicines,Card,Dr. S. Kale
+INV-1436,18 Sep 2024,"Baby Diapers (M, 40)",2,₹923,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1437,18 Sep 2024,Hand Sanitizer 500ml,3,₹217,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1438,18 Sep 2024,Face Masks (Pack of 50),1,₹364,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1439,18 Sep 2024,Protein Powder 1kg,1,"₹1,397",Imran Shaikh,Supplements,UPI,Dr. S. Kale
+INV-1440,18 Sep 2024,Cough Syrup 100ml,3,₹117,Sneha Pawar,Medicines,UPI,M. Fernandes
+INV-1441,18 Sep 2024,Bandage Roll,1,₹41,Kavya Reddy,First Aid,Cash,Dr. S. Kale
+INV-1442,19 Sep 2024,Cough Syrup 100ml,1,₹117,Imran Shaikh,Medicines,UPI,Dr. S. Kale
+INV-1443,19 Sep 2024,Bandage Roll,2,₹42,Walk-in,First Aid,Cash,M. Fernandes
+INV-1444,19 Sep 2024,Bandage Roll,6,₹39,Neha Kulkarni,First Aid,Cash,M. Fernandes
+INV-1445,19 Sep 2024,Bandage Roll,3,₹40,Walk-in,First Aid,Card,M. Fernandes
+INV-1446,19 Sep 2024,Bandage Roll,3,₹40,Walk-in,First Aid,Cash,M. Fernandes
+INV-1447,19 Sep 2024,Hand Sanitizer 500ml,2,₹211,Farah Khan,Hygiene,Cash,Dr. S. Kale
+INV-1448,19 Sep 2024,Antiseptic Liquid 250ml,1,₹149,Suresh Iyer,First Aid,Cash,M. Fernandes
+INV-1449,19 Sep 2024,Vitamin C Tablets,2,₹239,Walk-in,Supplements,Credit (Khata),M. Fernandes
+INV-1450,20 Sep 2024,Hand Sanitizer 500ml,2,₹201,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1451,20 Sep 2024,Bandage Roll,2,₹39,Rohan Mehta,First Aid,Cash,M. Fernandes
+INV-1452,20 Sep 2024,Antiseptic Liquid 250ml,1,₹148,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1453,21 Sep 2024,Cough Syrup 100ml,2,₹120,Walk-in,Medicines,UPI,M. Fernandes
+INV-1454,21 Sep 2024,Bandage Roll,3,₹40,Meera Das,First Aid,UPI,Dr. S. Kale
+INV-1455,21 Sep 2024,Bandage Roll,6,₹41,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1456,21 Sep 2024,Paracetamol 500mg (10 tabs),9,₹31,Pooja Desai,Medicines,UPI,M. Fernandes
+INV-1457,21 Sep 2024,Paracetamol 500mg (10 tabs),7,₹29,Meera Das,Medicines,UPI,M. Fernandes
+INV-1458,21 Sep 2024,Glucometer Strips (50),1,"₹1,102",Rahul Verma,Devices,Cash,M. Fernandes
+INV-1459,21 Sep 2024,Hand Sanitizer 500ml,3,₹217,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1460,21 Sep 2024,Face Masks (Pack of 50),1,₹366,Asha Patil,Hygiene,Credit (Khata),M. Fernandes
+INV-1461,21 Sep 2024,Face Masks (Pack of 50),3,₹337,Walk-in,Hygiene,Card,Dr. S. Kale
+INV-1462,21 Sep 2024,Vitamin C Tablets,1,₹230,Walk-in,Supplements,UPI,M. Fernandes
+INV-1463,22 Sep 2024,Glucometer Strips (50),2,"₹1,122",Walk-in,Devices,UPI,M. Fernandes
+INV-1464,22 Sep 2024,"Baby Diapers (M, 40)",1,₹923,,Baby Care,Cash,Dr. S. Kale
+INV-1465,22 Sep 2024,Glucometer Strips (50),2,"₹1,050",Sneha Pawar,Devices,Credit (Khata),M. Fernandes
+INV-1466,22 Sep 2024,Bandage Roll,2,₹40,,First Aid,UPI,M. Fernandes
+INV-1467,22 Sep 2024,Vitamin C Tablets,1,₹245,Vikram Joshi,Supplements,UPI,Dr. S. Kale
+INV-1468,22 Sep 2024,Cough Syrup 100ml,3,₹109,Anil Gupta,Medicines,Credit (Khata),Dr. S. Kale
+INV-1469,22 Sep 2024,Cough Syrup 100ml,3,₹116,Priya Nair,Medicines,Cash,M. Fernandes
+INV-1470,23 Sep 2024,Glucometer Strips (50),1,"₹1,061",Farah Khan,Devices,UPI,M. Fernandes
+INV-1471,23 Sep 2024,"Baby Diapers (M, 40)",1,₹864,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1472,23 Sep 2024,Vitamin C Tablets,1,₹252,Meera Das,Supplements,Cash,Dr. S. Kale
+INV-1473,23 Sep 2024,Face Masks (Pack of 50),1,₹363,Suresh Iyer,Hygiene,Cash,Dr. S. Kale
+INV-1474,24 Sep 2024,Hand Sanitizer 500ml,2,₹202,Walk-in,,Cash,M. Fernandes
+INV-1475,24 Sep 2024,Protein Powder 1kg,1,"₹1,425",Sneha Pawar,Supplements,Cash,M. Fernandes
+INV-1476,24 Sep 2024,Bandage Roll,2,₹42,Walk-in,First Aid,Cash,M. Fernandes
+INV-1477,24 Sep 2024,Antiseptic Liquid 250ml,1,₹144,Rohan Mehta,First Aid,Cash,Dr. S. Kale
+INV-1478,24 Sep 2024,"Baby Diapers (M, 40)",1,₹855,Sneha Pawar,Baby Care,Cash,M. Fernandes
+INV-1479,24 Sep 2024,Paracetamol 500mg (10 tabs),1,₹30,Walk-in,Medicines,UPI,M. Fernandes
+INV-1480,24 Sep 2024,Protein Powder 1kg,1,"₹1,491",Imran Shaikh,Supplements,Cash,Dr. S. Kale
+INV-1481,24 Sep 2024,"Baby Diapers (M, 40)",1,₹919,Rohan Mehta,Baby Care,Cash,Dr. S. Kale
+INV-1482,25 Sep 2024,Protein Powder 1kg,1,"₹1,498",Neha Kulkarni,Supplements,Cash,M. Fernandes
+INV-1483,25 Sep 2024,Cough Syrup 100ml,2,₹110,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1484,25 Sep 2024,Bandage Roll,8,₹39,Anil Gupta,First Aid,Cash,Dr. S. Kale
+INV-1485,25 Sep 2024,Face Masks (Pack of 50),2,₹337,Rahul Verma,Hygiene,UPI,Dr. S. Kale
+INV-1486,25 Sep 2024,Protein Powder 1kg,1,"₹1,390",Priya Nair,Supplements,UPI,M. Fernandes
+INV-1487,26 Sep 2024,Glucometer Strips (50),1,"₹1,140",Imran Shaikh,Devices,UPI,Dr. S. Kale
+INV-1488,26 Sep 2024,Protein Powder 1kg,3,"₹1,406",Neha Kulkarni,Supplements,Credit (Khata),Dr. S. Kale
+INV-1489,27 Sep 2024,Antiseptic Liquid 250ml,1,₹152,Walk-in,First Aid,UPI,M. Fernandes
+INV-1490,27 Sep 2024,Vitamin C Tablets,1,₹247,Imran Shaikh,Supplements,UPI,M. Fernandes
+INV-1491,27 Sep 2024,Bandage Roll,7,₹41,Walk-in,First Aid,Card,M. Fernandes
+INV-1492,27 Sep 2024,Bandage Roll,1,₹41,Walk-in,First Aid,Cash,M. Fernandes
+INV-1493,27 Sep 2024,Antiseptic Liquid 250ml,1,₹152,Suresh Iyer,First Aid,UPI,M. Fernandes
+INV-1494,27 Sep 2024,Paracetamol 500mg (10 tabs),3,₹29,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1495,27 Sep 2024,Face Masks (Pack of 50),1,₹356,Priya Nair,Hygiene,Card,Dr. S. Kale
+INV-1496,27 Sep 2024,Face Masks (Pack of 50),1,₹366,Arjun Singh,Hygiene,Cash,Dr. S. Kale
+INV-1497,28 Sep 2024,Face Masks (Pack of 50),1,₹347,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1498,28 Sep 2024,Antiseptic Liquid 250ml,1,₹151,Pooja Desai,First Aid,Card,Dr. S. Kale
+INV-1499,28 Sep 2024,Glucometer Strips (50),1,"₹1,117",Walk-in,Devices,Credit (Khata),Dr. S. Kale
+INV-1500,28 Sep 2024,Antiseptic Liquid 250ml,1,₹145,Pooja Desai,First Aid,Cash,M. Fernandes
+INV-1501,28 Sep 2024,Protein Powder 1kg,1,"₹1,394",Imran Shaikh,Supplements,Cash,Dr. S. Kale
+INV-1502,28 Sep 2024,Protein Powder 1kg,1,"₹1,440",Walk-in,Supplements,UPI,M. Fernandes
+INV-1503,28 Sep 2024,Paracetamol 500mg (10 tabs),1,₹31,,Medicines,Cash,M. Fernandes
+INV-1504,28 Sep 2024,Bandage Roll,3,₹38,Sneha Pawar,First Aid,Cash,Dr. S. Kale
+INV-1505,29 Sep 2024,Face Masks (Pack of 50),1,₹367,Rohan Mehta,Hygiene,UPI,M. Fernandes
+INV-1506,29 Sep 2024,Bandage Roll,1,₹38,Farah Khan,First Aid,Card,Dr. S. Kale
+INV-1507,29 Sep 2024,Face Masks (Pack of 50),2,₹345,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1508,29 Sep 2024,Hand Sanitizer 500ml,1,₹219,Arjun Singh,Hygiene,UPI,Dr. S. Kale
+INV-1509,29 Sep 2024,"Baby Diapers (M, 40)",1,₹918,Arjun Singh,Baby Care,UPI,M. Fernandes
+INV-1510,30 Sep 2024,Hand Sanitizer 500ml,3,₹212,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1511,30 Sep 2024,Paracetamol 500mg (10 tabs),5,₹30,Rohan Mehta,Medicines,UPI,Dr. S. Kale
+INV-1512,30 Sep 2024,Protein Powder 1kg,1,"₹1,509",Walk-in,Supplements,Card,M. Fernandes
+INV-1513,30 Sep 2024,Paracetamol 500mg (10 tabs),5,₹31,Walk-in,Medicines,Card,Dr. S. Kale
+INV-1514,30 Sep 2024,"Baby Diapers (M, 40)",1,₹857,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1515,01 Oct 2024,Glucometer Strips (50),1,"₹1,142",Walk-in,Devices,UPI,M. Fernandes
+INV-1516,01 Oct 2024,Hand Sanitizer 500ml,1,₹206,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1517,01 Oct 2024,Cough Syrup 100ml,1,₹119,Walk-in,Medicines,UPI,M. Fernandes
+INV-1518,02 Oct 2024,Paracetamol 500mg (10 tabs),3,₹31,Asha Patil,Medicines,UPI,Dr. S. Kale
+INV-1519,02 Oct 2024,Paracetamol 500mg (10 tabs),4,₹29,Walk-in,Medicines,Cash,M. Fernandes
+INV-1520,02 Oct 2024,Glucometer Strips (50),2,"₹1,116",Pooja Desai,Devices,Cash,M. Fernandes
+INV-1521,03 Oct 2024,Cough Syrup 100ml,2,₹110,Walk-in,Medicines,UPI,M. Fernandes
+INV-1522,03 Oct 2024,Bandage Roll,1,₹41,Rahul Verma,First Aid,UPI,Dr. S. Kale
+INV-1523,03 Oct 2024,Face Masks (Pack of 50),1,₹355,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1524,03 Oct 2024,Paracetamol 500mg (10 tabs),2,₹29,Anil Gupta,Medicines,UPI,M. Fernandes
+INV-1525,03 Oct 2024,Face Masks (Pack of 50),1,₹357,Meera Das,Hygiene,Card,Dr. S. Kale
+INV-1526,04 Oct 2024,Face Masks (Pack of 50),1,₹351,Walk-in,Hygiene,Card,Dr. S. Kale
+INV-1527,04 Oct 2024,Cough Syrup 100ml,2,₹116,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1528,05 Oct 2024,Vitamin C Tablets,1,₹230,Walk-in,Supplements,UPI,M. Fernandes
+INV-1529,05 Oct 2024,Face Masks (Pack of 50),2,₹350,Asha Patil,Hygiene,Cash,Dr. S. Kale
+INV-1530,05 Oct 2024,Face Masks (Pack of 50),2,₹364,,Hygiene,Cash,Dr. S. Kale
+INV-1531,06 Oct 2024,Antiseptic Liquid 250ml,1,₹146,Walk-in,First Aid,UPI,M. Fernandes
+INV-1532,06 Oct 2024,Paracetamol 500mg (10 tabs),4,₹30,Priya Nair,Medicines,UPI,Dr. S. Kale
+INV-1533,06 Oct 2024,Glucometer Strips (50),1,"₹1,063",Walk-in,Devices,Cash,Dr. S. Kale
+INV-1534,07 Oct 2024,"Baby Diapers (M, 40)",1,₹864,Vikram Joshi,Baby Care,UPI,M. Fernandes
+INV-1535,07 Oct 2024,Vitamin C Tablets,1,₹236,Sneha Pawar,Supplements,Cash,M. Fernandes
+INV-1536,07 Oct 2024,"Baby Diapers (M, 40)",1,₹889,Walk-in,Baby Care,Cash,Dr. S. Kale
+INV-1537,07 Oct 2024,Bandage Roll,4,₹42,Suresh Iyer,First Aid,UPI,M. Fernandes
+INV-1538,07 Oct 2024,"Baby Diapers (M, 40)",1,₹879,Anil Gupta,Baby Care,Card,Dr. S. Kale
+INV-1539,08 Oct 2024,Hand Sanitizer 500ml,2,₹207,Priya Nair,Hygiene,UPI,Dr. S. Kale
+INV-1540,08 Oct 2024,Bandage Roll,2,₹39,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1541,08 Oct 2024,Hand Sanitizer 500ml,3,₹211,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1542,08 Oct 2024,Cough Syrup 100ml,1,₹113,Walk-in,Medicines,Card,Dr. S. Kale
+INV-1543,09 Oct 2024,Bandage Roll,3,₹41,Arjun Singh,First Aid,UPI,M. Fernandes
+INV-1544,09 Oct 2024,Antiseptic Liquid 250ml,1,₹141,Pooja Desai,First Aid,UPI,M. Fernandes
+INV-1545,09 Oct 2024,Paracetamol 500mg (10 tabs),5,₹31,Walk-in,Medicines,Credit (Khata),M. Fernandes
+INV-1546,09 Oct 2024,Vitamin C Tablets,2,₹231,Neha Kulkarni,Supplements,Cash,Dr. S. Kale
+INV-1547,09 Oct 2024,Protein Powder 1kg,1,"₹1,505",Farah Khan,Supplements,UPI,M. Fernandes
+INV-1548,09 Oct 2024,Hand Sanitizer 500ml,1,₹219,Imran Shaikh,Hygiene,UPI,M. Fernandes
+INV-1549,10 Oct 2024,Cough Syrup 100ml,1,₹112,Walk-in,Medicines,UPI,M. Fernandes
+INV-1550,10 Oct 2024,Hand Sanitizer 500ml,2,₹203,Priya Nair,Hygiene,Cash,Dr. S. Kale
+INV-1551,10 Oct 2024,Cough Syrup 100ml,3,₹116,Asha Patil,Medicines,Card,Dr. S. Kale
+INV-1552,10 Oct 2024,Bandage Roll,3,₹40,Walk-in,First Aid,Card,M. Fernandes
+INV-1553,11 Oct 2024,Cough Syrup 100ml,1,₹111,Anil Gupta,Medicines,Cash,M. Fernandes
+INV-1554,11 Oct 2024,"Baby Diapers (M, 40)",1,₹858,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1555,11 Oct 2024,Cough Syrup 100ml,1,₹109,,Medicines,UPI,Dr. S. Kale
+INV-1556,12 Oct 2024,Vitamin C Tablets,1,₹229,Walk-in,Supplements,Cash,M. Fernandes
+INV-1557,12 Oct 2024,Face Masks (Pack of 50),1,₹350,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1558,12 Oct 2024,Cough Syrup 100ml,1,₹113,Walk-in,Medicines,Cash,M. Fernandes
+INV-1559,12 Oct 2024,Vitamin C Tablets,1,₹241,Rahul Verma,Supplements,UPI,M. Fernandes
+INV-1560,12 Oct 2024,Face Masks (Pack of 50),1,₹352,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1561,12 Oct 2024,Glucometer Strips (50),1,"₹1,104",Imran Shaikh,Devices,UPI,M. Fernandes
+INV-1562,13 Oct 2024,Glucometer Strips (50),1,"₹1,120",Walk-in,Devices,UPI,M. Fernandes
+INV-1563,13 Oct 2024,Paracetamol 500mg (10 tabs),3,₹29,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1564,13 Oct 2024,Cough Syrup 100ml,3,₹112,Asha Patil,Medicines,Cash,M. Fernandes
+INV-1565,13 Oct 2024,Hand Sanitizer 500ml,3,₹215,Walk-in,Hygiene,Card,M. Fernandes
+INV-1566,13 Oct 2024,Antiseptic Liquid 250ml,1,₹146,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1567,13 Oct 2024,Glucometer Strips (50),1,"₹1,071",Walk-in,Devices,Cash,Dr. S. Kale
+INV-1568,13 Oct 2024,"Baby Diapers (M, 40)",1,₹858,Walk-in,Baby Care,Cash,Dr. S. Kale
+INV-1569,14 Oct 2024,"Baby Diapers (M, 40)",1,₹860,Walk-in,Baby Care,Cash,M. Fernandes
+INV-1570,14 Oct 2024,Antiseptic Liquid 250ml,1,₹148,Walk-in,First Aid,Card,Dr. S. Kale
+INV-1571,14 Oct 2024,Cough Syrup 100ml,3,₹113,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1572,14 Oct 2024,Face Masks (Pack of 50),1,₹352,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1573,14 Oct 2024,"Baby Diapers (M, 40)",1,₹889,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1574,15 Oct 2024,Bandage Roll,1,₹39,Priya Nair,First Aid,Card,M. Fernandes
+INV-1575,15 Oct 2024,Paracetamol 500mg (10 tabs),1,₹30,Rahul Verma,Medicines,Card,Dr. S. Kale
+INV-1576,16 Oct 2024,Cough Syrup 100ml,4,₹115,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1577,17 Oct 2024,Bandage Roll,3,₹39,Asha Patil,First Aid,Credit (Khata),M. Fernandes
+INV-1578,17 Oct 2024,Hand Sanitizer 500ml,3,₹204,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1579,17 Oct 2024,"Baby Diapers (M, 40)",1,₹934,Meera Das,Baby Care,UPI,M. Fernandes
+INV-1580,18 Oct 2024,Vitamin C Tablets,1,₹252,Meera Das,Supplements,Cash,Dr. S. Kale
+INV-1581,18 Oct 2024,Cough Syrup 100ml,2,₹120,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1582,18 Oct 2024,Antiseptic Liquid 250ml,1,₹144,Walk-in,First Aid,Card,Dr. S. Kale
+INV-1583,18 Oct 2024,Cough Syrup 100ml,1,₹117,Walk-in,Medicines,Cash,M. Fernandes
+INV-1584,19 Oct 2024,Hand Sanitizer 500ml,1,₹209,Imran Shaikh,Hygiene,Card,M. Fernandes
+INV-1585,19 Oct 2024,"Baby Diapers (M, 40)",1,₹898,Neha Kulkarni,Baby Care,UPI,Dr. S. Kale
+INV-1586,19 Oct 2024,Antiseptic Liquid 250ml,1,₹140,Anil Gupta,First Aid,Cash,M. Fernandes
+INV-1587,19 Oct 2024,Bandage Roll,3,₹38,Walk-in,First Aid,UPI,M. Fernandes
+INV-1588,19 Oct 2024,Glucometer Strips (50),1,"₹1,089",Kavya Reddy,Devices,Cash,M. Fernandes
+INV-1589,19 Oct 2024,Vitamin C Tablets,1,₹246,Walk-in,Supplements,UPI,M. Fernandes
+INV-1590,20 Oct 2024,"Baby Diapers (M, 40)",1,₹893,Walk-in,Baby Care,Cash,M. Fernandes
+INV-1591,20 Oct 2024,Hand Sanitizer 500ml,1,₹201,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1592,20 Oct 2024,Paracetamol 500mg (10 tabs),4,₹29,Sneha Pawar,Medicines,Cash,Dr. S. Kale
+INV-1593,20 Oct 2024,Face Masks (Pack of 50),3,₹362,Walk-in,Hygiene,Card,Dr. S. Kale
+INV-1594,20 Oct 2024,Protein Powder 1kg,1,"₹1,397",Priya Nair,Supplements,Card,Dr. S. Kale
+INV-1595,20 Oct 2024,Vitamin C Tablets,1,₹249,Walk-in,Supplements,Cash,M. Fernandes
+INV-1596,20 Oct 2024,"Baby Diapers (M, 40)",1,₹912,Rohan Mehta,Baby Care,Card,M. Fernandes
+INV-1597,20 Oct 2024,"Baby Diapers (M, 40)",1,₹879,Meera Das,Baby Care,Cash,M. Fernandes
+INV-1598,21 Oct 2024,Vitamin C Tablets,1,₹247,Suresh Iyer,Supplements,Credit (Khata),M. Fernandes
+INV-1599,21 Oct 2024,Antiseptic Liquid 250ml,1,₹149,Walk-in,First Aid,Cash,M. Fernandes
+INV-1600,22 Oct 2024,Glucometer Strips (50),2,"₹1,104",Walk-in,Devices,Cash,M. Fernandes
+INV-1601,23 Oct 2024,Bandage Roll,2,₹42,Walk-in,First Aid,Credit (Khata),Dr. S. Kale
+INV-1602,23 Oct 2024,Paracetamol 500mg (10 tabs),3,₹29,Imran Shaikh,Medicines,Cash,Dr. S. Kale
+INV-1603,23 Oct 2024,Paracetamol 500mg (10 tabs),3,₹31,Kavya Reddy,Medicines,Credit (Khata),Dr. S. Kale
+INV-1604,24 Oct 2024,Cough Syrup 100ml,1,₹114,Walk-in,Medicines,Cash,M. Fernandes
+INV-1605,24 Oct 2024,Antiseptic Liquid 250ml,2,₹141,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1606,24 Oct 2024,Protein Powder 1kg,1,"₹1,389",Arjun Singh,Supplements,UPI,M. Fernandes
+INV-1607,24 Oct 2024,Antiseptic Liquid 250ml,1,₹142,Rahul Verma,First Aid,Cash,Dr. S. Kale
+INV-1608,25 Oct 2024,Protein Powder 1kg,2,"₹1,385",Walk-in,Supplements,Credit (Khata),Dr. S. Kale
+INV-1609,25 Oct 2024,Paracetamol 500mg (10 tabs),2,₹29,Walk-in,Medicines,UPI,M. Fernandes
+INV-1610,25 Oct 2024,"Baby Diapers (M, 40)",1,₹903,Walk-in,Baby Care,Card,Dr. S. Kale
+INV-1611,26 Oct 2024,Protein Powder 1kg,1,"₹1,490",Meera Das,Supplements,Cash,Dr. S. Kale
+INV-1612,26 Oct 2024,Bandage Roll,1,₹38,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1613,26 Oct 2024,Paracetamol 500mg (10 tabs),7,₹29,Pooja Desai,Medicines,Cash,M. Fernandes
+INV-1614,27 Oct 2024,Protein Powder 1kg,1,"₹1,389",Walk-in,Supplements,Cash,M. Fernandes
+INV-1615,27 Oct 2024,Paracetamol 500mg (10 tabs),4,₹31,Walk-in,Medicines,Card,Dr. S. Kale
+INV-1616,27 Oct 2024,Antiseptic Liquid 250ml,1,₹145,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1617,27 Oct 2024,Glucometer Strips (50),2,"₹1,080",Walk-in,Devices,Cash,M. Fernandes
+INV-1618,28 Oct 2024,Bandage Roll,2,₹41,Meera Das,First Aid,UPI,M. Fernandes
+INV-1619,28 Oct 2024,Bandage Roll,6,₹38,,First Aid,Card,Dr. S. Kale
+INV-1620,28 Oct 2024,Hand Sanitizer 500ml,4,₹214,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1621,28 Oct 2024,Glucometer Strips (50),1,"₹1,115",Rahul Verma,Devices,UPI,Dr. S. Kale
+INV-1622,28 Oct 2024,Glucometer Strips (50),2,"₹1,107",Walk-in,Devices,UPI,M. Fernandes
+INV-1623,28 Oct 2024,Antiseptic Liquid 250ml,1,₹138,Anil Gupta,First Aid,UPI,M. Fernandes
+INV-1624,29 Oct 2024,Protein Powder 1kg,1,"₹1,448",Walk-in,Supplements,Card,M. Fernandes
+INV-1625,29 Oct 2024,Face Masks (Pack of 50),2,₹362,Walk-in,,UPI,M. Fernandes
+INV-1626,29 Oct 2024,Antiseptic Liquid 250ml,1,₹151,Asha Patil,First Aid,Cash,M. Fernandes
+INV-1627,29 Oct 2024,Hand Sanitizer 500ml,1,₹212,Kavya Reddy,Hygiene,UPI,Dr. S. Kale
+INV-1628,29 Oct 2024,Glucometer Strips (50),1,"₹1,058",Vikram Joshi,Devices,Cash,M. Fernandes
+INV-1629,29 Oct 2024,Hand Sanitizer 500ml,2,₹217,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1630,29 Oct 2024,Antiseptic Liquid 250ml,2,₹143,Walk-in,First Aid,UPI,M. Fernandes
+INV-1631,29 Oct 2024,"Baby Diapers (M, 40)",1,₹865,Farah Khan,Baby Care,UPI,M. Fernandes
+INV-1632,30 Oct 2024,"Baby Diapers (M, 40)",1,₹879,Meera Das,Baby Care,Cash,Dr. S. Kale
+INV-1633,30 Oct 2024,"Baby Diapers (M, 40)",1,₹862,Walk-in,Baby Care,Cash,Dr. S. Kale
+INV-1634,31 Oct 2024,Hand Sanitizer 500ml,4,₹206,Rahul Verma,Hygiene,UPI,Dr. S. Kale
+INV-1635,31 Oct 2024,Cough Syrup 100ml,1,₹115,Suresh Iyer,Medicines,Cash,M. Fernandes
+INV-1636,31 Oct 2024,Cough Syrup 100ml,2,₹117,Rahul Verma,Medicines,UPI,Dr. S. Kale
+INV-1637,31 Oct 2024,Face Masks (Pack of 50),1,₹359,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1638,31 Oct 2024,Vitamin C Tablets,2,₹238,Kavya Reddy,Supplements,Cash,M. Fernandes
+INV-1639,31 Oct 2024,Glucometer Strips (50),1,"₹1,134",Walk-in,Devices,Cash,M. Fernandes
+INV-1640,01 Nov 2024,Bandage Roll,,₹40,Walk-in,First Aid,Cash,M. Fernandes
+INV-1641,01 Nov 2024,Vitamin C Tablets,1,₹244,Rahul Verma,Supplements,UPI,Dr. S. Kale
+INV-1642,02 Nov 2024,Face Masks (Pack of 50),1,₹355,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1643,02 Nov 2024,Bandage Roll,1,₹38,Walk-in,First Aid,Cash,M. Fernandes
+INV-1644,02 Nov 2024,Protein Powder 1kg,1,"₹1,457",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1645,02 Nov 2024,Cough Syrup 100ml,1,₹119,Meera Das,Medicines,Cash,M. Fernandes
+INV-1646,02 Nov 2024,Cough Syrup 100ml,2,₹116,Priya Nair,Medicines,Cash,Dr. S. Kale
+INV-1647,03 Nov 2024,Hand Sanitizer 500ml,3,₹200,Kavya Reddy,Hygiene,UPI,Dr. S. Kale
+INV-1648,03 Nov 2024,Bandage Roll,5,₹41,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1649,03 Nov 2024,Face Masks (Pack of 50),1,₹360,Walk-in,Hygiene,Card,M. Fernandes
+INV-1650,03 Nov 2024,Cough Syrup 100ml,2,₹113,Priya Nair,Medicines,UPI,Dr. S. Kale
+INV-1651,03 Nov 2024,"Baby Diapers (M, 40)",1,₹884,Kavya Reddy,Baby Care,UPI,Dr. S. Kale
+INV-1652,03 Nov 2024,Bandage Roll,3,₹42,Walk-in,First Aid,Cash,M. Fernandes
+INV-1653,04 Nov 2024,Glucometer Strips (50),4,"₹1,147",Pooja Desai,Devices,UPI,M. Fernandes
+INV-1654,04 Nov 2024,Antiseptic Liquid 250ml,2,₹139,Walk-in,First Aid,Cash,Dr. S. Kale
+INV-1655,04 Nov 2024,Vitamin C Tablets,1,₹232,Neha Kulkarni,Supplements,Card,M. Fernandes
+INV-1656,04 Nov 2024,Hand Sanitizer 500ml,3,₹218,Neha Kulkarni,Hygiene,Credit (Khata),Dr. S. Kale
+INV-1657,04 Nov 2024,Paracetamol 500mg (10 tabs),6,₹29,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1658,04 Nov 2024,"Baby Diapers (M, 40)",2,₹936,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1659,04 Nov 2024,Vitamin C Tablets,1,₹229,Rahul Verma,Supplements,UPI,Dr. S. Kale
+INV-1660,04 Nov 2024,"Baby Diapers (M, 40)",1,₹878,Walk-in,Baby Care,UPI,Dr. S. Kale
+INV-1661,05 Nov 2024,Glucometer Strips (50),1,"₹1,124",Walk-in,Devices,UPI,Dr. S. Kale
+INV-1662,06 Nov 2024,Protein Powder 1kg,3,"₹1,412",Kavya Reddy,Supplements,Cash,M. Fernandes
+INV-1663,06 Nov 2024,Antiseptic Liquid 250ml,1,₹143,Kavya Reddy,First Aid,UPI,Dr. S. Kale
+INV-1664,06 Nov 2024,Bandage Roll,1,₹41,Walk-in,First Aid,Cash,M. Fernandes
+INV-1665,06 Nov 2024,Face Masks (Pack of 50),1,₹335,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1666,07 Nov 2024,Bandage Roll,7,₹39,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1667,07 Nov 2024,Paracetamol 500mg (10 tabs),3,₹30,Farah Khan,Medicines,Credit (Khata),Dr. S. Kale
+INV-1668,07 Nov 2024,Glucometer Strips (50),1,"₹1,138",Walk-in,Devices,UPI,M. Fernandes
+INV-1669,07 Nov 2024,Glucometer Strips (50),2,"₹1,091",Walk-in,Devices,Cash,Dr. S. Kale
+INV-1670,07 Nov 2024,Paracetamol 500mg (10 tabs),6,₹29,Walk-in,Medicines,Credit (Khata),M. Fernandes
+INV-1671,07 Nov 2024,Antiseptic Liquid 250ml,1,₹142,Walk-in,First Aid,Credit (Khata),Dr. S. Kale
+INV-1672,08 Nov 2024,Bandage Roll,4,₹38,Pooja Desai,First Aid,UPI,Dr. S. Kale
+INV-1673,08 Nov 2024,Vitamin C Tablets,1,₹237,Walk-in,Supplements,UPI,M. Fernandes
+INV-1674,08 Nov 2024,Face Masks (Pack of 50),1,₹356,Asha Patil,Hygiene,UPI,Dr. S. Kale
+INV-1675,08 Nov 2024,Paracetamol 500mg (10 tabs),5,₹31,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1676,08 Nov 2024,"Baby Diapers (M, 40)",1,₹937,Asha Patil,Baby Care,Credit (Khata),M. Fernandes
+INV-1677,08 Nov 2024,"Baby Diapers (M, 40)",3,₹863,Asha Patil,Baby Care,Cash,M. Fernandes
+INV-1678,09 Nov 2024,Hand Sanitizer 500ml,1,₹210,Sneha Pawar,Hygiene,Cash,M. Fernandes
+INV-1679,09 Nov 2024,Face Masks (Pack of 50),2,₹355,Meera Das,Hygiene,Card,Dr. S. Kale
+INV-1680,09 Nov 2024,Vitamin C Tablets,1,₹233,Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1681,09 Nov 2024,Cough Syrup 100ml,4,₹119,Rahul Verma,Medicines,Cash,Dr. S. Kale
+INV-1682,09 Nov 2024,"Baby Diapers (M, 40)",2,₹930,Suresh Iyer,Baby Care,UPI,M. Fernandes
+INV-1683,09 Nov 2024,Bandage Roll,2,₹41,Walk-in,First Aid,UPI,M. Fernandes
+INV-1684,09 Nov 2024,Face Masks (Pack of 50),2,₹363,Arjun Singh,Hygiene,Cash,Dr. S. Kale
+INV-1685,09 Nov 2024,Protein Powder 1kg,2,"₹1,492",Walk-in,Supplements,Credit (Khata),M. Fernandes
+INV-1686,09 Nov 2024,"Baby Diapers (M, 40)",1,₹944,Walk-in,Baby Care,Cash,Dr. S. Kale
+INV-1687,10 Nov 2024,Antiseptic Liquid 250ml,1,₹149,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1688,10 Nov 2024,Paracetamol 500mg (10 tabs),2,₹29,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1689,10 Nov 2024,Vitamin C Tablets,1,₹229,Walk-in,Supplements,Cash,M. Fernandes
+INV-1690,10 Nov 2024,Vitamin C Tablets,3,₹247,Imran Shaikh,Supplements,UPI,M. Fernandes
+INV-1691,10 Nov 2024,Cough Syrup 100ml,4,₹119,Vikram Joshi,Medicines,Cash,Dr. S. Kale
+INV-1692,10 Nov 2024,Hand Sanitizer 500ml,1,₹214,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1693,11 Nov 2024,Face Masks (Pack of 50),1,₹365,Walk-in,Hygiene,Credit (Khata),Dr. S. Kale
+INV-1694,11 Nov 2024,Bandage Roll,4,₹38,Walk-in,First Aid,UPI,M. Fernandes
+INV-1695,11 Nov 2024,"Baby Diapers (M, 40)",1,₹897,Vikram Joshi,Baby Care,Cash,M. Fernandes
+INV-1696,11 Nov 2024,Cough Syrup 100ml,1,₹113,Anil Gupta,Medicines,,M. Fernandes
+INV-1697,12 Nov 2024,"Baby Diapers (M, 40)",2,₹935,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1698,12 Nov 2024,Cough Syrup 100ml,1,₹112,Walk-in,Medicines,Card,M. Fernandes
+INV-1699,12 Nov 2024,Bandage Roll,2,₹41,Meera Das,First Aid,Cash,M. Fernandes
+INV-1700,12 Nov 2024,Cough Syrup 100ml,1,₹121,Asha Patil,Medicines,UPI,Dr. S. Kale
+INV-1701,12 Nov 2024,Face Masks (Pack of 50),1,₹357,Walk-in,Hygiene,Card,Dr. S. Kale
+INV-1702,12 Nov 2024,Cough Syrup 100ml,1,₹110,Suresh Iyer,Medicines,UPI,M. Fernandes
+INV-1703,13 Nov 2024,"Baby Diapers (M, 40)",1,₹872,Vikram Joshi,Baby Care,UPI,Dr. S. Kale
+INV-1704,13 Nov 2024,Bandage Roll,1,₹39,Walk-in,First Aid,Credit (Khata),Dr. S. Kale
+INV-1705,13 Nov 2024,Vitamin C Tablets,1,₹251,Walk-in,Supplements,UPI,M. Fernandes
+INV-1706,13 Nov 2024,Antiseptic Liquid 250ml,1,₹139,Neha Kulkarni,First Aid,Card,Dr. S. Kale
+INV-1707,13 Nov 2024,"Baby Diapers (M, 40)",1,₹937,Sneha Pawar,Baby Care,UPI,M. Fernandes
+INV-1708,13 Nov 2024,"Baby Diapers (M, 40)",1,₹910,Walk-in,,UPI,M. Fernandes
+INV-1709,13 Nov 2024,Bandage Roll,4,₹39,Walk-in,First Aid,Card,Dr. S. Kale
+INV-1710,14 Nov 2024,Face Masks (Pack of 50),1,₹351,Anil Gupta,Hygiene,Cash,M. Fernandes
+INV-1711,14 Nov 2024,Face Masks (Pack of 50),2,₹362,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1712,14 Nov 2024,Vitamin C Tablets,1,₹238,Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1713,14 Nov 2024,Protein Powder 1kg,2,"₹1,516",Anil Gupta,Supplements,Card,M. Fernandes
+INV-1714,15 Nov 2024,"Baby Diapers (M, 40)",1,₹942,Sneha Pawar,Baby Care,Credit (Khata),M. Fernandes
+INV-1715,15 Nov 2024,Paracetamol 500mg (10 tabs),9,₹29,Kavya Reddy,Medicines,Cash,M. Fernandes
+INV-1716,15 Nov 2024,Paracetamol 500mg (10 tabs),6,₹30,Walk-in,Medicines,Cash,M. Fernandes
+INV-1717,15 Nov 2024,Vitamin C Tablets,1,₹235,Asha Patil,Supplements,UPI,M. Fernandes
+INV-1718,15 Nov 2024,Hand Sanitizer 500ml,4,₹212,Arjun Singh,Hygiene,Cash,Dr. S. Kale
+INV-1719,15 Nov 2024,Glucometer Strips (50),1,"₹1,105",Walk-in,Devices,UPI,M. Fernandes
+INV-1720,15 Nov 2024,Paracetamol 500mg (10 tabs),4,₹29,Pooja Desai,Medicines,Cash,Dr. S. Kale
+INV-1721,15 Nov 2024,Bandage Roll,1,₹39,Imran Shaikh,First Aid,UPI,M. Fernandes
+INV-1722,15 Nov 2024,Paracetamol 500mg (10 tabs),3,₹30,Kavya Reddy,Medicines,UPI,Dr. S. Kale
+INV-1723,16 Nov 2024,Antiseptic Liquid 250ml,2,₹143,Walk-in,First Aid,Card,M. Fernandes
+INV-1724,16 Nov 2024,Protein Powder 1kg,1,"₹1,469",Anil Gupta,Supplements,Card,M. Fernandes
+INV-1725,16 Nov 2024,"Baby Diapers (M, 40)",2,₹868,Walk-in,Baby Care,Cash,M. Fernandes
+INV-1726,16 Nov 2024,Protein Powder 1kg,1,"₹1,443",Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1727,16 Nov 2024,Vitamin C Tablets,1,₹245,Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1728,16 Nov 2024,Face Masks (Pack of 50),1,₹347,Neha Kulkarni,Hygiene,Card,M. Fernandes
+INV-1729,17 Nov 2024,"Baby Diapers (M, 40)",1,₹912,Vikram Joshi,Baby Care,Cash,Dr. S. Kale
+INV-1730,17 Nov 2024,Cough Syrup 100ml,1,₹114,Vikram Joshi,Medicines,Cash,M. Fernandes
+INV-1731,17 Nov 2024,Cough Syrup 100ml,2,₹116,Pooja Desai,Medicines,Credit (Khata),Dr. S. Kale
+INV-1732,17 Nov 2024,Bandage Roll,2,₹39,Sneha Pawar,First Aid,Cash,Dr. S. Kale
+INV-1733,17 Nov 2024,Cough Syrup 100ml,1,₹116,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1734,17 Nov 2024,"Baby Diapers (M, 40)",2,₹935,Rohan Mehta,Baby Care,Card,M. Fernandes
+INV-1735,17 Nov 2024,Bandage Roll,2,₹41,Anil Gupta,First Aid,UPI,Dr. S. Kale
+INV-1736,17 Nov 2024,Cough Syrup 100ml,1,₹117,Walk-in,Medicines,Cash,M. Fernandes
+INV-1737,18 Nov 2024,Cough Syrup 100ml,1,₹111,Walk-in,Medicines,Cash,M. Fernandes
+INV-1738,18 Nov 2024,Protein Powder 1kg,2,"₹1,405",Kavya Reddy,Supplements,Cash,Dr. S. Kale
+INV-1739,19 Nov 2024,Face Masks (Pack of 50),3,₹337,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1740,19 Nov 2024,Cough Syrup 100ml,2,₹113,Walk-in,Medicines,UPI,M. Fernandes
+INV-1741,19 Nov 2024,"Baby Diapers (M, 40)",1,₹895,Walk-in,Baby Care,Cash,M. Fernandes
+INV-1742,19 Nov 2024,Hand Sanitizer 500ml,1,₹220,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1743,19 Nov 2024,Cough Syrup 100ml,1,₹116,Walk-in,Medicines,UPI,M. Fernandes
+INV-1744,19 Nov 2024,Protein Powder 1kg,1,"₹1,412",Walk-in,,UPI,M. Fernandes
+INV-1745,19 Nov 2024,Cough Syrup 100ml,2,₹119,Meera Das,Medicines,Cash,Dr. S. Kale
+INV-1746,19 Nov 2024,Glucometer Strips (50),1,"₹1,062",Sneha Pawar,Devices,Cash,Dr. S. Kale
+INV-1747,19 Nov 2024,Cough Syrup 100ml,1,₹118,Sneha Pawar,Medicines,UPI,M. Fernandes
+INV-1748,20 Nov 2024,Paracetamol 500mg (10 tabs),4,₹31,,Medicines,Cash,M. Fernandes
+INV-1749,20 Nov 2024,Protein Powder 1kg,1,"₹1,496",Walk-in,Supplements,,M. Fernandes
+INV-1750,20 Nov 2024,Protein Powder 1kg,1,"₹1,379",Walk-in,Supplements,Cash,M. Fernandes
+INV-1751,21 Nov 2024,Cough Syrup 100ml,3,₹120,Walk-in,Medicines,Cash,M. Fernandes
+INV-1752,21 Nov 2024,Cough Syrup 100ml,2,₹120,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1753,21 Nov 2024,Protein Powder 1kg,1,"₹1,386",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1754,21 Nov 2024,Bandage Roll,2,₹40,Asha Patil,First Aid,UPI,M. Fernandes
+INV-1755,21 Nov 2024,Protein Powder 1kg,1,"₹1,501",Imran Shaikh,Supplements,Credit (Khata),Dr. S. Kale
+INV-1756,21 Nov 2024,Glucometer Strips (50),1,"₹1,071",Arjun Singh,Devices,UPI,M. Fernandes
+INV-1757,22 Nov 2024,Vitamin C Tablets,2,₹238,Pooja Desai,Supplements,UPI,Dr. S. Kale
+INV-1758,22 Nov 2024,Vitamin C Tablets,3,₹249,Kavya Reddy,Supplements,UPI,M. Fernandes
+INV-1759,22 Nov 2024,Glucometer Strips (50),1,"₹1,052",,Devices,Cash,M. Fernandes
+INV-1760,22 Nov 2024,Antiseptic Liquid 250ml,1,₹149,Walk-in,First Aid,UPI,M. Fernandes
+INV-1761,22 Nov 2024,Face Masks (Pack of 50),2,₹342,Walk-in,Hygiene,Card,M. Fernandes
+INV-1762,22 Nov 2024,Antiseptic Liquid 250ml,1,₹151,Farah Khan,First Aid,Cash,M. Fernandes
+INV-1763,22 Nov 2024,Cough Syrup 100ml,1,₹110,Walk-in,Medicines,UPI,M. Fernandes
+INV-1764,22 Nov 2024,"Baby Diapers (M, 40)",1,₹936,Walk-in,Baby Care,,M. Fernandes
+INV-1765,22 Nov 2024,"Baby Diapers (M, 40)",1,₹871,Walk-in,Baby Care,Credit (Khata),M. Fernandes
+INV-1766,23 Nov 2024,Face Masks (Pack of 50),1,₹337,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1767,23 Nov 2024,Hand Sanitizer 500ml,1,₹211,Farah Khan,Hygiene,Cash,M. Fernandes
+INV-1768,23 Nov 2024,Antiseptic Liquid 250ml,1,₹142,Suresh Iyer,First Aid,Card,Dr. S. Kale
+INV-1769,23 Nov 2024,Paracetamol 500mg (10 tabs),3,₹31,Suresh Iyer,Medicines,UPI,M. Fernandes
+INV-1770,23 Nov 2024,Vitamin C Tablets,1,₹232,Walk-in,Supplements,Cash,M. Fernandes
+INV-1771,24 Nov 2024,Cough Syrup 100ml,1,₹116,Walk-in,Medicines,UPI,M. Fernandes
+INV-1772,24 Nov 2024,Cough Syrup 100ml,3,₹119,Sneha Pawar,Medicines,Cash,M. Fernandes
+INV-1773,24 Nov 2024,Hand Sanitizer 500ml,4,₹201,Arjun Singh,Hygiene,Cash,M. Fernandes
+INV-1774,24 Nov 2024,Bandage Roll,2,₹40,Walk-in,First Aid,Credit (Khata),M. Fernandes
+INV-1775,24 Nov 2024,Cough Syrup 100ml,1,₹114,Asha Patil,Medicines,Credit (Khata),M. Fernandes
+INV-1776,24 Nov 2024,Face Masks (Pack of 50),1,₹341,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1777,25 Nov 2024,Antiseptic Liquid 250ml,1,₹148,Meera Das,First Aid,UPI,M. Fernandes
+INV-1778,25 Nov 2024,Cough Syrup 100ml,2,₹115,Rohan Mehta,Medicines,Cash,Dr. S. Kale
+INV-1779,25 Nov 2024,Vitamin C Tablets,1,₹235,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1780,25 Nov 2024,Protein Powder 1kg,2,"₹1,466",Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1781,26 Nov 2024,Protein Powder 1kg,1,"₹1,441",Walk-in,Supplements,UPI,M. Fernandes
+INV-1782,26 Nov 2024,Glucometer Strips (50),1,"₹1,097",Meera Das,Devices,UPI,Dr. S. Kale
+INV-1783,26 Nov 2024,Paracetamol 500mg (10 tabs),3,₹30,Kavya Reddy,Medicines,Card,Dr. S. Kale
+INV-1784,26 Nov 2024,Cough Syrup 100ml,1,₹117,Walk-in,Medicines,UPI,M. Fernandes
+INV-1785,26 Nov 2024,Protein Powder 1kg,1,"₹1,512",Walk-in,Supplements,Credit (Khata),Dr. S. Kale
+INV-1786,26 Nov 2024,Paracetamol 500mg (10 tabs),2,₹29,Priya Nair,Medicines,Cash,M. Fernandes
+INV-1787,27 Nov 2024,Hand Sanitizer 500ml,3,₹202,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1788,27 Nov 2024,Bandage Roll,1,₹40,Anil Gupta,First Aid,Cash,Dr. S. Kale
+INV-1789,27 Nov 2024,Cough Syrup 100ml,4,₹112,Walk-in,Medicines,Cash,M. Fernandes
+INV-1790,27 Nov 2024,Vitamin C Tablets,1,₹228,Pooja Desai,Supplements,Credit (Khata),M. Fernandes
+INV-1791,28 Nov 2024,Glucometer Strips (50),1,"₹1,051",Rohan Mehta,Devices,Cash,M. Fernandes
+INV-1792,28 Nov 2024,Paracetamol 500mg (10 tabs),6,₹30,Neha Kulkarni,Medicines,UPI,Dr. S. Kale
+INV-1793,28 Nov 2024,Antiseptic Liquid 250ml,1,₹146,Farah Khan,First Aid,Card,Dr. S. Kale
+INV-1794,28 Nov 2024,Hand Sanitizer 500ml,3,₹204,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1795,28 Nov 2024,Vitamin C Tablets,1,₹236,Arjun Singh,Supplements,Cash,Dr. S. Kale
+INV-1796,28 Nov 2024,"Baby Diapers (M, 40)",1,₹874,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1797,28 Nov 2024,Cough Syrup 100ml,3,₹119,Pooja Desai,Medicines,UPI,Dr. S. Kale
+INV-1798,28 Nov 2024,Bandage Roll,3,₹40,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1799,28 Nov 2024,Cough Syrup 100ml,2,₹117,Farah Khan,Medicines,Cash,M. Fernandes
+INV-1800,29 Nov 2024,Face Masks (Pack of 50),2,₹355,Imran Shaikh,Hygiene,UPI,M. Fernandes
+INV-1801,29 Nov 2024,Vitamin C Tablets,1,₹235,Farah Khan,Supplements,UPI,Dr. S. Kale
+INV-1802,29 Nov 2024,Antiseptic Liquid 250ml,4,₹141,Walk-in,First Aid,UPI,Dr. S. Kale
+INV-1803,29 Nov 2024,Face Masks (Pack of 50),2,₹351,Farah Khan,Hygiene,UPI,Dr. S. Kale
+INV-1804,29 Nov 2024,Vitamin C Tablets,1,₹234,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1805,29 Nov 2024,Glucometer Strips (50),1,"₹1,130",Walk-in,Devices,UPI,Dr. S. Kale
+INV-1806,29 Nov 2024,Bandage Roll,3,₹40,Neha Kulkarni,First Aid,Cash,M. Fernandes
+INV-1807,29 Nov 2024,Antiseptic Liquid 250ml,1,₹140,Walk-in,First Aid,Card,Dr. S. Kale
+INV-1808,29 Nov 2024,Cough Syrup 100ml,3,₹116,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1809,30 Nov 2024,Protein Powder 1kg,1,"₹1,422",Imran Shaikh,Supplements,UPI,M. Fernandes
+INV-1810,30 Nov 2024,Cough Syrup 100ml,4,₹119,Meera Das,Medicines,Cash,M. Fernandes
+INV-1811,30 Nov 2024,Vitamin C Tablets,2,₹250,Walk-in,Supplements,UPI,Dr. S. Kale
+INV-1812,30 Nov 2024,Face Masks (Pack of 50),1,₹361,Walk-in,Hygiene,Cash,Dr. S. Kale
+INV-1813,30 Nov 2024,Antiseptic Liquid 250ml,1,₹144,Walk-in,First Aid,UPI,M. Fernandes
+INV-1814,01 Dec 2024,Cough Syrup 100ml,4,₹113,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1815,01 Dec 2024,"Baby Diapers (M, 40)",1,₹858,Arjun Singh,Baby Care,Card,M. Fernandes
+INV-1816,01 Dec 2024,Cough Syrup 100ml,1,₹117,Arjun Singh,Medicines,UPI,M. Fernandes
+INV-1817,01 Dec 2024,Face Masks (Pack of 50),3,₹367,Walk-in,Hygiene,UPI,M. Fernandes
+INV-1818,01 Dec 2024,Glucometer Strips (50),1,"₹1,139",Walk-in,Devices,Cash,M. Fernandes
+INV-1819,01 Dec 2024,Cough Syrup 100ml,3,₹118,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1820,02 Dec 2024,Cough Syrup 100ml,5,₹116,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1821,02 Dec 2024,Glucometer Strips (50),2,"₹1,139",Vikram Joshi,Devices,Cash,M. Fernandes
+INV-1822,02 Dec 2024,Bandage Roll,4,₹40,Arjun Singh,First Aid,Cash,M. Fernandes
+INV-1823,02 Dec 2024,Paracetamol 500mg (10 tabs),5,₹29,Walk-in,Medicines,Cash,M. Fernandes
+INV-1824,02 Dec 2024,Cough Syrup 100ml,1,₹120,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1825,03 Dec 2024,Cough Syrup 100ml,1,₹117,Walk-in,,Cash,Dr. S. Kale
+INV-1826,03 Dec 2024,Hand Sanitizer 500ml,1,₹207,Rohan Mehta,Hygiene,Cash,M. Fernandes
+INV-1827,03 Dec 2024,Bandage Roll,1,₹42,Arjun Singh,First Aid,Cash,M. Fernandes
+INV-1828,03 Dec 2024,Vitamin C Tablets,1,₹233,Walk-in,Supplements,Card,Dr. S. Kale
+INV-1829,03 Dec 2024,Antiseptic Liquid 250ml,1,₹146,Walk-in,First Aid,UPI,M. Fernandes
+INV-1830,03 Dec 2024,Face Masks (Pack of 50),1,₹367,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1831,04 Dec 2024,Face Masks (Pack of 50),2,₹362,Suresh Iyer,Hygiene,Cash,M. Fernandes
+INV-1832,04 Dec 2024,Cough Syrup 100ml,2,₹118,Meera Das,Medicines,Cash,M. Fernandes
+INV-1833,04 Dec 2024,Vitamin C Tablets,2,₹232,Anil Gupta,Supplements,Card,M. Fernandes
+INV-1834,04 Dec 2024,Cough Syrup 100ml,2,₹116,Rahul Verma,Medicines,UPI,M. Fernandes
+INV-1835,04 Dec 2024,Bandage Roll,3,₹39,Rohan Mehta,First Aid,UPI,M. Fernandes
+INV-1836,04 Dec 2024,Glucometer Strips (50),1,"₹1,130",Walk-in,Devices,UPI,Dr. S. Kale
+INV-1837,05 Dec 2024,Cough Syrup 100ml,2,₹121,Rahul Verma,Medicines,UPI,M. Fernandes
+INV-1838,05 Dec 2024,Vitamin C Tablets,2,₹240,Rahul Verma,Supplements,Card,Dr. S. Kale
+INV-1839,05 Dec 2024,Glucometer Strips (50),1,"₹1,150",Walk-in,Devices,UPI,M. Fernandes
+INV-1840,05 Dec 2024,"Baby Diapers (M, 40)",2,₹932,Kavya Reddy,Baby Care,Cash,Dr. S. Kale
+INV-1841,05 Dec 2024,Antiseptic Liquid 250ml,2,₹142,Sneha Pawar,First Aid,Cash,Dr. S. Kale
+INV-1842,05 Dec 2024,"Baby Diapers (M, 40)",2,₹857,Rahul Verma,Baby Care,Cash,Dr. S. Kale
+INV-1843,06 Dec 2024,Face Masks (Pack of 50),1,₹365,Meera Das,Hygiene,UPI,M. Fernandes
+INV-1844,06 Dec 2024,Face Masks (Pack of 50),1,₹337,Walk-in,Hygiene,UPI,Dr. S. Kale
+INV-1845,06 Dec 2024,Vitamin C Tablets,,₹234,Priya Nair,Supplements,UPI,Dr. S. Kale
+INV-1846,06 Dec 2024,"Baby Diapers (M, 40)",1,₹882,Walk-in,Baby Care,UPI,M. Fernandes
+INV-1847,07 Dec 2024,Vitamin C Tablets,1,₹232,Priya Nair,Supplements,UPI,Dr. S. Kale
+INV-1848,07 Dec 2024,Cough Syrup 100ml,1,₹118,Suresh Iyer,Medicines,Credit (Khata),M. Fernandes
+INV-1849,07 Dec 2024,Glucometer Strips (50),2,"₹1,150",Walk-in,Devices,UPI,Dr. S. Kale
+INV-1850,07 Dec 2024,Cough Syrup 100ml,1,₹114,Farah Khan,Medicines,UPI,M. Fernandes
+INV-1851,07 Dec 2024,Paracetamol 500mg (10 tabs),7,₹31,Walk-in,Medicines,UPI,Dr. S. Kale
+INV-1852,08 Dec 2024,Paracetamol 500mg (10 tabs),4,₹29,Rahul Verma,Medicines,UPI,M. Fernandes
+INV-1853,08 Dec 2024,Paracetamol 500mg (10 tabs),4,₹31,Vikram Joshi,Medicines,Cash,M. Fernandes
+INV-1854,08 Dec 2024,Glucometer Strips (50),1,"₹1,094",Imran Shaikh,Devices,UPI,Dr. S. Kale
+INV-1855,08 Dec 2024,Vitamin C Tablets,1,₹235,Asha Patil,Supplements,UPI,M. Fernandes
+INV-1856,08 Dec 2024,"Baby Diapers (M, 40)",2,₹942,Rohan Mehta,Baby Care,UPI,M. Fernandes
+INV-1857,08 Dec 2024,Bandage Roll,1,₹41,Walk-in,First Aid,Cash,M. Fernandes
+INV-1858,08 Dec 2024,"Baby Diapers (M, 40)",1,₹905,Arjun Singh,Baby Care,UPI,Dr. S. Kale
+INV-1859,08 Dec 2024,Antiseptic Liquid 250ml,1,₹150,Neha Kulkarni,First Aid,Credit (Khata),M. Fernandes
+INV-1860,09 Dec 2024,Bandage Roll,4,₹39,Walk-in,First Aid,Card,M. Fernandes
+INV-1861,09 Dec 2024,Cough Syrup 100ml,2,₹120,Rahul Verma,Medicines,UPI,Dr. S. Kale
+INV-1862,09 Dec 2024,Paracetamol 500mg (10 tabs),4,₹31,Rohan Mehta,Medicines,Credit (Khata),Dr. S. Kale
+INV-1863,09 Dec 2024,"Baby Diapers (M, 40)",1,₹893,Priya Nair,Baby Care,Cash,Dr. S. Kale
+INV-1864,09 Dec 2024,Cough Syrup 100ml,2,₹116,Kavya Reddy,Medicines,Credit (Khata),M. Fernandes
+INV-1865,09 Dec 2024,"Baby Diapers (M, 40)",2,₹917,Meera Das,Baby Care,UPI,Dr. S. Kale
+INV-1866,09 Dec 2024,"Baby Diapers (M, 40)",1,₹938,Imran Shaikh,Baby Care,Cash,M. Fernandes
+INV-1867,09 Dec 2024,Hand Sanitizer 500ml,3,₹208,Kavya Reddy,Hygiene,Cash,M. Fernandes
+INV-1868,09 Dec 2024,"Baby Diapers (M, 40)",1,₹857,Walk-in,Baby Care,Cash,M. Fernandes
+INV-1869,10 Dec 2024,Bandage Roll,1,₹41,Vikram Joshi,First Aid,Cash,Dr. S. Kale
+INV-1870,10 Dec 2024,Face Masks (Pack of 50),4,₹358,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1871,10 Dec 2024,Cough Syrup 100ml,2,₹119,Neha Kulkarni,Medicines,UPI,M. Fernandes
+INV-1872,10 Dec 2024,Protein Powder 1kg,1,"₹1,425",Asha Patil,Supplements,Credit (Khata),M. Fernandes
+INV-1873,10 Dec 2024,Paracetamol 500mg (10 tabs),2,₹31,Asha Patil,Medicines,Credit (Khata),M. Fernandes
+INV-1874,10 Dec 2024,Hand Sanitizer 500ml,3,₹209,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1875,10 Dec 2024,Paracetamol 500mg (10 tabs),7,₹30,Arjun Singh,Medicines,UPI,Dr. S. Kale
+INV-1876,10 Dec 2024,Cough Syrup 100ml,2,₹119,Arjun Singh,Medicines,Cash,Dr. S. Kale
+INV-1877,11 Dec 2024,Protein Powder 1kg,2,"₹1,463",Kavya Reddy,Supplements,UPI,Dr. S. Kale
+INV-1878,11 Dec 2024,Vitamin C Tablets,1,₹247,Pooja Desai,Supplements,Cash,M. Fernandes
+INV-1879,11 Dec 2024,Protein Powder 1kg,1,"₹1,396",Walk-in,Supplements,UPI,M. Fernandes
+INV-1880,11 Dec 2024,Cough Syrup 100ml,3,₹117,Vikram Joshi,Medicines,Cash,M. Fernandes
+INV-1881,11 Dec 2024,Cough Syrup 100ml,1,₹120,Rohan Mehta,Medicines,Card,Dr. S. Kale
+INV-1882,11 Dec 2024,Cough Syrup 100ml,3,₹118,Arjun Singh,Medicines,UPI,Dr. S. Kale
+INV-1883,11 Dec 2024,Glucometer Strips (50),1,"₹1,141",Walk-in,Devices,Card,Dr. S. Kale
+INV-1884,11 Dec 2024,Glucometer Strips (50),1,"₹1,135",Sneha Pawar,Devices,UPI,Dr. S. Kale
+INV-1885,12 Dec 2024,Antiseptic Liquid 250ml,1,₹147,Imran Shaikh,First Aid,UPI,M. Fernandes
+INV-1886,12 Dec 2024,Antiseptic Liquid 250ml,1,₹140,Walk-in,First Aid,Cash,M. Fernandes
+INV-1887,12 Dec 2024,Antiseptic Liquid 250ml,1,₹148,Walk-in,First Aid,Cash,M. Fernandes
+INV-1888,12 Dec 2024,"Baby Diapers (M, 40)",2,₹903,Sneha Pawar,Baby Care,Cash,Dr. S. Kale
+INV-1889,12 Dec 2024,Cough Syrup 100ml,2,₹114,Farah Khan,Medicines,UPI,Dr. S. Kale
+INV-1890,13 Dec 2024,Glucometer Strips (50),3,"₹1,127",Vikram Joshi,Devices,Card,M. Fernandes
+INV-1891,13 Dec 2024,Face Masks (Pack of 50),16,₹354,Meera Das,Hygiene,UPI,M. Fernandes
+INV-1892,13 Dec 2024,Hand Sanitizer 500ml,2,₹200,Suresh Iyer,Hygiene,Credit (Khata),M. Fernandes
+INV-1893,13 Dec 2024,Glucometer Strips (50),2,"₹1,127",Anil Gupta,Devices,Cash,M. Fernandes
+INV-1894,13 Dec 2024,Vitamin C Tablets,2,₹238,Sneha Pawar,Supplements,Cash,Dr. S. Kale
+INV-1895,13 Dec 2024,Protein Powder 1kg,1,"₹1,401",Walk-in,Supplements,UPI,M. Fernandes
+INV-1896,13 Dec 2024,Cough Syrup 100ml,1,₹114,Walk-in,Medicines,UPI,M. Fernandes
+INV-1897,13 Dec 2024,Paracetamol 500mg (10 tabs),1,₹30,Rahul Verma,Medicines,UPI,M. Fernandes
+INV-1898,14 Dec 2024,Vitamin C Tablets,1,₹250,Walk-in,Supplements,Card,M. Fernandes
+INV-1899,14 Dec 2024,Protein Powder 1kg,1,"₹1,414",Walk-in,Supplements,Cash,Dr. S. Kale
+INV-1900,14 Dec 2024,Paracetamol 500mg (10 tabs),3,₹29,Walk-in,Medicines,Cash,Dr. S. Kale
+INV-1901,14 Dec 2024,Protein Powder 1kg,1,"₹1,506",Walk-in,Supplements,Credit (Khata),Dr. S. Kale
+INV-1902,14 Dec 2024,Cough Syrup 100ml,1,₹120,Suresh Iyer,Medicines,UPI,M. Fernandes
+INV-1903,14 Dec 2024,Cough Syrup 100ml,2,₹116,Sneha Pawar,Medicines,UPI,M. Fernandes
+INV-1904,15 Dec 2024,Bandage Roll,4,₹39,Arjun Singh,First Aid,UPI,Dr. S. Kale
+INV-1905,15 Dec 2024,Hand Sanitizer 500ml,1,₹218,Walk-in,Hygiene,Cash,M. Fernandes
+INV-1906,15 Dec 2024,Hand Sanitizer 500ml,1,₹210,Walk-in,Hygiene,UPI,M. Fernandes
